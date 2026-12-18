@@ -1,0 +1,72 @@
+{
+  "k01": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k01/illustration.png",
+    "sha256": "d3836e7e33d7f1ee90f9122e34704d87c6b8bdcb6287ddcee98f91d9a972ad75",
+    "last_modified": "2026-12-18T01:15:21+00:00"
+  },
+  "k02": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k02/illustration.png",
+    "sha256": "eeb20013cc396fbaf10bde81ccff3e267aab4d519dbb2234339b363b7681124e",
+    "last_modified": "2026-12-18T01:15:22+00:00"
+  },
+  "k03": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k03/illustration.png",
+    "sha256": "650c2b28afa12d7ab1829451aaf0efeecf3f420d8c2c0a7d0ea20a8514b4fcef",
+    "last_modified": "2026-12-18T01:15:22+00:00"
+  },
+  "k04": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k04/illustration.png",
+    "sha256": "9010d519b821e59bd9e8a0a7c77cc924327cf7f0251dde93fe28e19a6553e1b7",
+    "last_modified": "2026-12-18T01:15:23+00:00"
+  },
+  "k05": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k05/illustration.png",
+    "sha256": "3acb51abb7b00a70e84b31c4c75d1115a45267b41453f925738e7001824eeaf8",
+    "last_modified": "2026-12-18T01:15:24+00:00"
+  },
+  "k06": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k06/illustration.png",
+    "sha256": "ff9cfc6f840a8093cff69a2755bd032a007a1151cda53d6a459070bbdd9fc8dd",
+    "last_modified": "2026-12-18T01:15:25+00:00"
+  },
+  "k07": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k07/illustration.png",
+    "sha256": "744aaf7b7fa20ce8ef324508019a31809d2ab2e18370c9964ee27acb5cc822b9",
+    "last_modified": "2026-12-18T01:15:26+00:00"
+  },
+  "k08": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k08/illustration.png",
+    "sha256": "fea1ada73ceefe919b4f21b64870efb70f06e5da090f8b52fbb2471d39efd55b",
+    "last_modified": "2026-12-18T01:15:26+00:00"
+  },
+  "k09": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k09/illustration.png",
+    "sha256": "f90f584368401024fc727083d3aee100ea9563c04bf5bdd88f1dbe047b83ad82",
+    "last_modified": "2026-12-18T01:15:27+00:00"
+  },
+  "k10": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k10/illustration.png",
+    "sha256": "d3b200301e9864b9d9170ab587c0ce2bcdb883fdc7deddeb4834472a55bd61c0",
+    "last_modified": "2026-12-18T01:15:28+00:00"
+  },
+  "k11": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k11/illustration.png",
+    "sha256": "aef799b2393e7a17ef4790f93e830dd35774b192854d3ec55a79cfc991ec46ef",
+    "last_modified": "2026-12-18T01:15:29+00:00"
+  },
+  "k12": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k12/illustration.png",
+    "sha256": "f18fbb144510295feef9188149b085a6304ed8204c084f19339a2521b3b369e3",
+    "last_modified": "2026-12-18T01:15:30+00:00"
+  },
+  "k13": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k13/illustration.png",
+    "sha256": "59d13a06749d3a7a568234225c9bc4e9bbbe62cda982e6d6e96b0fa4d7993c99",
+    "last_modified": "2026-12-18T01:15:30+00:00"
+  },
+  "k14": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k14/illustration.png",
+    "sha256": "c7710bf25e3017369d25790c513c2f1f1b7e46a775f31b12085dab91034930ae",
+    "last_modified": "2026-12-18T01:15:31+00:00"
+  }
+}

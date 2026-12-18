@@ -1,0 +1,3120 @@
+{
+  "k01": {
+    "group": "g1",
+    "id": "k01",
+    "name": "Emma",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k01/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "d3836e7e33d7f1ee90f9122e34704d87c6b8bdcb6287ddcee98f91d9a972ad75",
+    "reasons": [],
+    "fix": ""
+  },
+  "k02": {
+    "group": "g1",
+    "id": "k02",
+    "name": "Lucas",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k02/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 452,
+    "tokens_out": 65,
+    "image_sha256": "eeb20013cc396fbaf10bde81ccff3e267aab4d519dbb2234339b363b7681124e",
+    "reasons": [
+      "There is a signature/logo in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' to ensure the generated image adheres to the 'Must not show' requirement."
+  },
+  "k15": {
+    "group": "g1-resume",
+    "id": "k15",
+    "name": "Erik",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k15/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 449,
+    "tokens_out": 16,
+    "image_sha256": "238a40f7b2d268575be1059318e38d7d38479178b48a5574bcd40f8e4a9b48bd",
+    "reasons": [],
+    "fix": ""
+  },
+  "k51": {
+    "group": "g3",
+    "id": "k51",
+    "name": "Quinn",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k51/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 451,
+    "tokens_out": 16,
+    "image_sha256": "1230d3cecb3a6c72c60b53a1951fbb3cfa24706ea3b327939c6aa6fb37da280c",
+    "reasons": [],
+    "fix": ""
+  },
+  "k26": {
+    "group": "g2",
+    "id": "k26",
+    "name": "Kara",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k26/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 203,
+    "image_sha256": "6999437439abfb8e2fac4892f5867164e5a51215af09ebdc11335358f20a5a04",
+    "reasons": [
+      "The child is standing *near* a horse, but is not actively *using* horse toys as requested. The prompt specifically asks for the child to be 'happily using Horse toys'.",
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be *playing with* or *riding* the horse, and to reinforce the 'no signatures' requirement. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 18-year-old child happily *riding* a Horse in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the horse clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k76": {
+    "group": "g4",
+    "id": "k76",
+    "name": "Seth",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k76/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 138,
+    "image_sha256": "47bc2f313b68bcefb630bf7d5c9f6fa85591b3768a51124e2386c712b812765e",
+    "reasons": [
+      "The child is holding a microphone but the paint set and art set are not clearly visible or being used.",
+      "The child is not clearly 'happily using' the items, just holding a microphone."
+    ],
+    "fix": "Refine the prompt to emphasize the child actively using *all* the items: 'A cheerful 11-year-old child happily painting with the paint set, singing into the microphone, and drawing with the art set on a sunny morning in Abidjan, Côte d'Ivoire...'.  Also, specify the art set contents (e.g., 'with colored pencils and paper')."
+  },
+  "k126": {
+    "group": "g6",
+    "id": "k126",
+    "name": "Owen",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k126/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 91,
+    "image_sha256": "451338228cc121addf3defa78310d586302b0a8cc4999e467c2069eccab613e4",
+    "reasons": [
+      "The child is holding a book, but is not *using* it (reading, studying, etc.).",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically state the child should be actively engaged with the books - reading, studying, or otherwise using them. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k101": {
+    "group": "g5",
+    "id": "k101",
+    "name": "Tina",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k101/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 173,
+    "image_sha256": "652566c70bb1042cfe43d188530cb077e7774beb54c0d3598f72d8ef06336049",
+    "reasons": [
+      "The prompt requests both a Fishing rod *and* Board games to be shown, but only the fishing rod is present.",
+      "The age of the child is specified as 16, but the child appears much younger."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 16-year-old child happily using Fishing rod *and* playing Board games on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k151": {
+    "group": "g7",
+    "id": "k151",
+    "name": "Xara",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k151/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 132,
+    "image_sha256": "4d1ded79dd5298d3f61150f7b85d8f2268df512878138badcca7f9f98407383f",
+    "reasons": [
+      "The child is using a gaming console, but dance shoes are not visible.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state the dance shoes should be visible on the child's feet, and emphasize the child's age as 17. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily using a gaming console *while wearing dance shoes*, on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k176": {
+    "group": "g8",
+    "id": "k176",
+    "name": "Frank",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k176/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 97,
+    "image_sha256": "708eddec825bd9b2535ebaacbe56310c69d122ee518a258185bd9c78c0448e33",
+    "reasons": [
+      "There is a signature visible in the bottom right corner of the image.",
+      "The comic books are not clearly visible - they appear to be a generic book, not specifically comic books."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signature' and to emphasize the comic books should be clearly identifiable as such (e.g., 'the child is reading a comic book with visible panels and speech bubbles')."
+  },
+  "k03": {
+    "group": "g1",
+    "id": "k03",
+    "name": "Noah",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k03/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 70,
+    "image_sha256": "650c2b28afa12d7ab1829451aaf0efeecf3f420d8c2c0a7d0ea20a8514b4fcef",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' to reinforce the exclusion of any identifying marks on the image."
+  },
+  "k52": {
+    "group": "g3",
+    "id": "k52",
+    "name": "Alex",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k52/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 460,
+    "tokens_out": 157,
+    "image_sha256": "d22dda5cd9192e0130e57ca218f43b8e0b30fd18138798d05b0ca3c15a9b0b5c",
+    "reasons": [
+      "The illustration shows a chess set and comic books, but does not show a sleeping bag.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state that all three gifts (comic books, chess set, and sleeping bag) must be visible and to reinforce the 'no signatures' requirement. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 5-year-old child happily using comic books, chess set, *and a sleeping bag* on a sunny morning in Abidjan, Côte d'Ivoire... No text, no letters, no lettering, *no signatures*, no logos, no brand names.'"
+  },
+  "k16": {
+    "group": "g1-resume",
+    "id": "k16",
+    "name": "Linnea",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k16/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 251,
+    "image_sha256": "87369fc97f62d08bf1b7ba2322ba51fa50089928c44fb532bdac6110e3656d7b",
+    "reasons": [
+      "The child is holding art supplies (a paintbrush), but is not *using* them. They are simply holding them.",
+      "The art supplies are minimal - just a paintbrush. The brief asks for 'art supplies' which implies more than one item (e.g., paints, crayons, paper).",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically state the child should be *actively* using the art supplies (e.g., painting, drawing, coloring). Add 'multiple' to the art supplies description. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 7-year-old child happily *painting with* art supplies on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the *multiple* art supplies clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k77": {
+    "group": "g4",
+    "id": "k77",
+    "name": "Iris",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k77/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 454,
+    "tokens_out": 16,
+    "image_sha256": "7f58779c4bbdc1177d159a0af5e834396a0fac9c6d08dfdeff0151e559839f8f",
+    "reasons": [],
+    "fix": ""
+  },
+  "k127": {
+    "group": "g6",
+    "id": "k127",
+    "name": "Owen",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k127/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 95,
+    "image_sha256": "06d31626a25e6c66afb95c8d8d2ce9db3f4370dc465c1bb223863de3e0c47f16",
+    "reasons": [
+      "The child is only shown with a guitar and a fishing rod line. The star chart is missing.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state that all three gifts (guitar, star chart, and fishing rod) must be actively used or clearly visible in the scene. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k27": {
+    "group": "g2",
+    "id": "k27",
+    "name": "Kate",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k27/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 464,
+    "tokens_out": 142,
+    "image_sha256": "02ed1c38bcc21f94543d414003deda8446a59308878ee7bb161c7ba235dd4e22",
+    "reasons": [
+      "The illustration shows a microphone and music player, but not riding boots or a Lego set.",
+      "The child is not *happily* using all the gifts, just the microphone."
+    ],
+    "fix": "Revise the prompt to specifically request the child to be actively engaged with *all* the gifts (microphone, music player, riding boots, and Lego set) in a cheerful manner. For example: 'A cheerful 4-year-old child happily singing into a microphone, listening to music on a music player, wearing riding boots, and building with a Lego set...'. Also, emphasize the inclusion of all items in the prompt."
+  },
+  "k152": {
+    "group": "g7",
+    "id": "k152",
+    "name": "Owen",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k152/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 73,
+    "image_sha256": "b3f048f7be63a846f31ff780c96b43e69aa806f318b47c34d6d9e5259f75203b",
+    "reasons": [
+      "Headphones are not visible.",
+      "The child appears younger than 16 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state 'clearly visible headphones' and 'a 16-year-old child'. Consider adding 'over-ear headphones' to be more specific."
+  },
+  "k102": {
+    "group": "g5",
+    "id": "k102",
+    "name": "Yuki",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k102/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 110,
+    "image_sha256": "a57b0cb84c5f91bdd8f81213c9ac1ac753b5dcda5c1d661d5082af39bbf46a8e",
+    "reasons": [
+      "The child is present, but is not *using* the tracks. They are standing *near* the tracks, but not actively engaged with them.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically state the child is actively using the tracks - e.g., 'a cheerful 14-year-old child happily *running on* tracks'. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k177": {
+    "group": "g8",
+    "id": "k177",
+    "name": "Peter",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k177/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 165,
+    "image_sha256": "a834bb44e98880cdf52f836458c9be4a266864e6e6bfd9ccaaaa5bf1d09473d1",
+    "reasons": [
+      "The child is holding a fairy wand and what appears to be a fish, but the fabric and jewelry making kit are not visible.",
+      "The fishing guide is not visible.",
+      "The child appears much younger than 16 years old."
+    ],
+    "fix": "Revise the prompt to specifically request the child to be *actively using* all four gifts (fabric, fairy wand, jewelry making kit, and fishing guide) in a visible way. Also, emphasize the age of the child as 16. For example: 'A cheerful 16-year-old child happily *working with* fabric, holding a fairy wand, *creating jewelry with* a jewelry making kit, and *consulting* a fishing guide on a sunny morning...'"
+  },
+  "k04": {
+    "group": "g1",
+    "id": "k04",
+    "name": "Sofia",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k04/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 205,
+    "image_sha256": "9010d519b821e59bd9e8a0a7c77cc924327cf7f0251dde93fe28e19a6553e1b7",
+    "reasons": [
+      "The child is holding a paintbrush, but there is no paint set visible. The prompt specifically requests the child to be *using* a paint set.",
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state the paint set should be open and in use, with paints and brushes visible. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 6-year-old child happily *painting with* a paint set on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the paint set clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k53": {
+    "group": "g3",
+    "id": "k53",
+    "name": "Tina",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k53/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 112,
+    "image_sha256": "d8b20ff9970a75aea5c519c56ef911d1f9de47740516fa426872594984dcfbcd",
+    "reasons": [
+      "The illustration only shows baking supplies, it does not show board games or a jewelry making kit.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to specifically request all three gifts (baking supplies, board games, and a jewelry making kit) to be visible in the scene. Also, adjust the prompt to emphasize the child's age as 17, perhaps by adding details like height or clothing style that suggest a teenager."
+  },
+  "k17": {
+    "group": "g1-resume",
+    "id": "k17",
+    "name": "Oscar",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k17/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "aa8bdbba49a9c6b3896541cf2499a3f6d988522c70c867ebf05e09a9160760d8",
+    "reasons": [],
+    "fix": ""
+  },
+  "k128": {
+    "group": "g6",
+    "id": "k128",
+    "name": "Owen",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k128/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 142,
+    "image_sha256": "f23683ec90d9f81a5f663285dbe4ced3809f03dd3822fd7fc403d6280793190d",
+    "reasons": [
+      "The illustration shows a child using a guitar, but does not show a sewing kit or a racing track.",
+      "The prompt requests a single child, but the illustration shows two children."
+    ],
+    "fix": "Revise the prompt to specifically request the inclusion of a sewing kit and a racing track alongside the guitar. Also, clarify that only one child should be present. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 10-year-old child happily using a guitar, a sewing kit, and a racing track on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k78": {
+    "group": "g4",
+    "id": "k78",
+    "name": "Mia",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k78/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 466,
+    "tokens_out": 175,
+    "image_sha256": "c131ec95117a225000a5e72cd29834a41c7e46f64f548088798419c9f967d6e1",
+    "reasons": [
+      "The coding kit and space toys are not clearly visible. Only the chess set and drawing supplies are prominent.",
+      "The background doesn't strongly convey Abidjan, Côte d'Ivoire. While there are colorful houses and palm trees, it lacks specific cultural elements that would clearly place it in that location."
+    ],
+    "fix": "Revise the prompt to emphasize the visibility of *all* the gifts. Specifically add 'clearly visible coding kit and space toys alongside the chess set and drawing supplies'. Also, add details to the background to make it more distinctly Abidjan, Côte d'Ivoire, such as specific architectural styles, clothing, or local flora/fauna. For example: 'Include details like brightly colored wax print fabrics, traditional Ivorian architecture, and specific local plants in the background.'"
+  },
+  "k153": {
+    "group": "g7",
+    "id": "k153",
+    "name": "Xander",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k153/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 120,
+    "image_sha256": "0ae96dcbc7d16323b493ab9abeeee65b323b8f7bb61994be748f5ce5eeb7dee3",
+    "reasons": [
+      "The prompt requests both a sewing kit *and* a drone to be visible, but only the drone is present in the image.",
+      "The sewing kit is missing."
+    ],
+    "fix": "Revise the prompt to explicitly state both items need to be clearly visible and in use by the child. For example: 'A cheerful 12-year-old child happily using a Sewing kit *and* operating a Drone...'. Consider adding details about how the child is using both items simultaneously or in close proximity to emphasize their presence."
+  },
+  "k28": {
+    "group": "g2",
+    "id": "k28",
+    "name": "Uma",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k28/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 195,
+    "image_sha256": "fb4d7a37bfee69eacf447ee26b86e01c2d8d823f15eaee3d2372c72e2f140072",
+    "reasons": [
+      "The child is using a bike, but the tiara and space toys are not visible.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be using *all* of the gifts simultaneously or in a clearly visible arrangement. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 11-year-old child happily using tiara, Bike, and space toys on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k178": {
+    "group": "g8",
+    "id": "k178",
+    "name": "Wendy",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k178/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 67,
+    "image_sha256": "221b819e210039715c80a4f603e29e2dc88efbf7c48c69ed61059a489c5c02c6",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Add 'no signatures' to the 'Must not show' list. The prompt already excludes lettering and logos, but a signature is a distinct element that needs to be explicitly excluded."
+  },
+  "k103": {
+    "group": "g5",
+    "id": "k103",
+    "name": "Carter",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k103/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 144,
+    "image_sha256": "a6f37a3536b328eb8dcf05402671d5cfafcd1387bf89b6b36ac6e45ea5ab0a6f",
+    "reasons": [
+      "The child is using a blue plastic box with colorful blocks, not a tackle box as specified in the prompt.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically request a tackle box (fishing tackle box) and emphasize the absence of any signatures or markings. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 3-year-old child happily using a *fishing tackle box* on a sunny morning in Abidjan, Côte d'Ivoire... No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k05": {
+    "group": "g1",
+    "id": "k05",
+    "name": "Mika",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k05/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "3acb51abb7b00a70e84b31c4c75d1115a45267b41453f925738e7001824eeaf8",
+    "reasons": [],
+    "fix": ""
+  },
+  "k54": {
+    "group": "g3",
+    "id": "k54",
+    "name": "Noah",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k54/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 105,
+    "image_sha256": "11dfca26b0bd5d5f33840e67ab08b10ffbd44484ce327438c02a5965e3c283cc",
+    "reasons": [
+      "Space toys are not visible in the illustration.",
+      "The child is using a microscope, but space toys are missing."
+    ],
+    "fix": "Add space toys (e.g., a rocket ship, planets, astronauts) near the child or in the background to fulfill the 'space toys' requirement. The prompt should explicitly state *where* the space toys should be located (e.g., 'scattered around the child', 'on a table nearby')."
+  },
+  "k18": {
+    "group": "g1-resume",
+    "id": "k18",
+    "name": "Saga",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k18/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "059356b9ce51006f7c949bb63c291d5a08c11a5bde093246dd8a4af645f33657",
+    "reasons": [],
+    "fix": ""
+  },
+  "k129": {
+    "group": "g6",
+    "id": "k129",
+    "name": "Yara",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k129/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 465,
+    "tokens_out": 100,
+    "image_sha256": "600ebd3f71a4b2275f809cad5f21745d792eae57a5bf9dc2e65224d1064ab45c",
+    "reasons": [
+      "The illustration shows a tackle box and crafts, but does *not* show an astronaut costume or planetarium.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state that the child should be actively using *all* of the items: tackle box, crafts, astronaut costume, and planetarium. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k79": {
+    "group": "g4",
+    "id": "k79",
+    "name": "Paul",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k79/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 67,
+    "image_sha256": "dd9a5b5bbd255658c8d1f937890334e566c630fff2aa50ef6c0cc7b86cb4bb9a",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image ('oHe')."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' to ensure the generated image adheres to the 'Must not show' criteria."
+  },
+  "k154": {
+    "group": "g7",
+    "id": "k154",
+    "name": "Tina",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k154/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 465,
+    "tokens_out": 119,
+    "image_sha256": "5957c7b61dc76a4c0219f51677f23cd8913e889f117dbb5fba79fa5475548ce2",
+    "reasons": [
+      "The illustration only shows a jump rope. The scrapbook, star chart, and tea set are missing.",
+      "The child appears much younger than 18 years old.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state all four gifts (scrapbook, jump rope, star chart, tea set) must be visible in the scene and that the child should appear to be 18 years old. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k29": {
+    "group": "g2",
+    "id": "k29",
+    "name": "Adam",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k29/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 164,
+    "image_sha256": "990a6fd886ab8b6e3dc5dcd3c1f030985c3f05f1b8fa10e91b2f283b0fdf2f63",
+    "reasons": [
+      "The coding kit is not clearly visible. While beads are present, the coding kit is missing or not prominent enough.",
+      "The child's age is not clearly 12 years old - it's difficult to assess age from the back view."
+    ],
+    "fix": "Revise the prompt to specifically emphasize the coding kit alongside the beads, ensuring both are clearly visible and actively being used by the child. Add details to the child's appearance (e.g., height, build) to better convey a 12-year-old's age. For example: 'A cheerful 12-year-old child happily using both beads *and* a coding kit (clearly showing the electronic components) on a sunny morning...'"
+  },
+  "k179": {
+    "group": "g8",
+    "id": "k179",
+    "name": "Hugo",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k179/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 178,
+    "image_sha256": "0c19be38c76c6875feeaed3ff9e71ac273e16d3e2497a89bf142ccc62234444e",
+    "reasons": [
+      "The child is holding a lollipop, not a fairy wand as requested.",
+      "There is a signature in the bottom right corner, which is explicitly prohibited."
+    ],
+    "fix": "Revise the prompt to specifically state the child must be holding a fairy wand, and reiterate that no signatures or logos should be present. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 3-year-old child happily using a fairy wand on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the fairy wand clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k104": {
+    "group": "g5",
+    "id": "k104",
+    "name": "Ruby",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k104/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 460,
+    "tokens_out": 171,
+    "image_sha256": "7047cf880bb11c32aca34910b42bdaecf6c4e47cd6a51b43ce1ac7de476f482f",
+    "reasons": [
+      "The prompt requests a child using science experiments, a star chart, and tech gadgets. The image shows a child with some science equipment (beakers, a machine), but no star chart or tech gadgets are visible.",
+      "There is a signature in the bottom right corner, which the prompt specifically states must not be present."
+    ],
+    "fix": "Revise the prompt to explicitly request the inclusion of a star chart and tech gadgets alongside the science experiments. Add 'no signature' to the 'Must not show' list to reinforce this requirement. For example: 'Storybook scene: ... a cheerful 4-year-old child happily using science experiments, a star chart, and tech gadgets... No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k06": {
+    "group": "g1",
+    "id": "k06",
+    "name": "Aino",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k06/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 98,
+    "image_sha256": "ff9cfc6f840a8093cff69a2755bd032a007a1151cda53d6a459070bbdd9fc8dd",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "The child is *near* the reindeer, but not actively *using* it. They are standing and looking at it, not playing with it."
+    ],
+    "fix": "Revise the prompt to explicitly state 'The child is actively playing with the plush reindeer, hugging it, or leading it.' and 'Absolutely no signatures or markings of any kind.'"
+  },
+  "k19": {
+    "group": "g1-resume",
+    "id": "k19",
+    "name": "Viktor",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k19/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 451,
+    "tokens_out": 16,
+    "image_sha256": "93408b535d2d1a643646a3b268e4cb967a3a056d5511711cc5447df63149eaac",
+    "reasons": [],
+    "fix": ""
+  },
+  "k55": {
+    "group": "g3",
+    "id": "k55",
+    "name": "Adam",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k55/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 179,
+    "image_sha256": "b52b5d7536a6d67a32d6733168bb91480875097fd58c23e5a68ea7029a0f36a9",
+    "reasons": [
+      "The prompt specifies the child is *using* the unicorns, but the child is simply *looking* at them. There is no interaction or indication of use.",
+      "The prompt specifies a 12-year-old child, but the child appears much younger."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 12-year-old child happily *playing with* Unicorns on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k130": {
+    "group": "g6",
+    "id": "k130",
+    "name": "Yuki",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k130/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 135,
+    "image_sha256": "4ba9173117d14fbbbc2b5d7316a2d5a3da4c03272e4310893d64f82020c47fd3",
+    "reasons": [
+      "The child is using a tiara and a drone, but the cooking set is missing.",
+      "The child is holding what appears to be a phone, not a cooking set item."
+    ],
+    "fix": "Revise the prompt to specifically state the child should be *actively* using all three gifts: 'A cheerful 7-year-old child happily using a tiara, Drone, *and a cooking set item (e.g., stirring a pot, holding a whisk)* on a sunny morning...'.  This will encourage the AI to include all requested elements and show the child interacting with them."
+  },
+  "k155": {
+    "group": "g7",
+    "id": "k155",
+    "name": "Henry",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k155/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 452,
+    "tokens_out": 99,
+    "image_sha256": "b568f06d897b1fd9cf096e8a0e93a1bbdc886009a35b5abf3cac27ce9f6cefe0",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "While a guitar is present, other musical instruments are not clearly visible."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' and to include more specific instructions for additional musical instruments, such as 'include drums, a xylophone, or other West African percussion instruments in the background'. Also, emphasize the need to avoid any artist signatures."
+  },
+  "k80": {
+    "group": "g4",
+    "id": "k80",
+    "name": "Emma",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k80/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 457,
+    "tokens_out": 146,
+    "image_sha256": "df24b6cff79a8521745de82a774fe8288fd290556302453a7642a7c0173fd841",
+    "reasons": [
+      "The illustration shows a child using books and a skateboard, but does *not* show a trampoline.",
+      "The brief asks for a 13-year-old child, but the child appears much younger."
+    ],
+    "fix": "Revise the prompt to specifically request the inclusion of a trampoline in the scene, and clarify the age of the child to be closer to 13 years old. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 13-year-old child happily using Books, skateboard, *and trampoline* on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k180": {
+    "group": "g8",
+    "id": "k180",
+    "name": "Charlie",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k180/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 452,
+    "tokens_out": 16,
+    "image_sha256": "051f42e0dc2a3d08e79c4449d5fe709308030015b6ef402dd8c2df4769dad175",
+    "reasons": [],
+    "fix": ""
+  },
+  "k105": {
+    "group": "g5",
+    "id": "k105",
+    "name": "Hannah",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k105/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 111,
+    "image_sha256": "d8651bf2da645d582e709140671a2100905f2a0ad747f6f92a7ad446eefad0bc",
+    "reasons": [
+      "The child is present, but is not using a scrapbook. The prompt specifically requests the child *using* a scrapbook.",
+      "There appears to be some lettering on one of the buildings."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively engaged with the scrapbook (e.g., 'a cheerful 10-year-old child happily *working in* a scrapbook'). Add 'no writing on buildings' to the 'Must not show' list."
+  },
+  "k07": {
+    "group": "g1",
+    "id": "k07",
+    "name": "Oliver",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k07/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 451,
+    "tokens_out": 63,
+    "image_sha256": "744aaf7b7fa20ce8ef324508019a31809d2ab2e18370c9964ee27acb5cc822b9",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' to ensure the generated image adheres to the 'Must not show' criteria."
+  },
+  "k30": {
+    "group": "g2",
+    "id": "k30",
+    "name": "Leo",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k30/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 469,
+    "tokens_out": 212,
+    "image_sha256": "744ff12c25037ebab34a3110bfff75d927598592638dcbf8a87b5205a67f972f",
+    "reasons": [
+      "The illustration does not show the child using a recipe book, superhero action figures, or a train set. It only shows a child near a tackle box and what appears to be another box.",
+      "The child's age is not 18 as specified in the prompt."
+    ],
+    "fix": "Revise the prompt to specifically instruct the AI to depict the child *actively using* all four items (recipe book, tackle box, superhero action figures, and train set) simultaneously or in a clear arrangement showing their use. Also, adjust the age of the child to be more appropriate for a storybook illustration (e.g., 8-10 years old). For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 8-year-old child happily using a recipe book while playing with Superhero action figures and a Train set, with a tackle box nearby, on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k20": {
+    "group": "g1-resume",
+    "id": "k20",
+    "name": "Elsa",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k20/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 450,
+    "tokens_out": 16,
+    "image_sha256": "5cdeb2575e02f136e9032b6cf3bbdc124db41fd9452dd8c8b6e8952a3b7d115c",
+    "reasons": [],
+    "fix": ""
+  },
+  "k56": {
+    "group": "g3",
+    "id": "k56",
+    "name": "Xara",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k56/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 449,
+    "tokens_out": 16,
+    "image_sha256": "4da3d8480962d99c01b32077cbc2cc03bf01311f7f810b0153c14a0a52449515",
+    "reasons": [],
+    "fix": ""
+  },
+  "k131": {
+    "group": "g6",
+    "id": "k131",
+    "name": "Isla",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k131/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 105,
+    "image_sha256": "664d2dcf99aad9107d569c3929ca871a9de072367301e95163216d0dc6a9dd59",
+    "reasons": [
+      "The illustration shows a child using a fishing rod, but does not show tracks, a bookcase, or drawing supplies.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the child must be interacting with *all* of the listed gifts (tracks, fishing guide, bookcase, drawing supplies) simultaneously or in a clearly visible arrangement. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k156": {
+    "group": "g7",
+    "id": "k156",
+    "name": "Owen",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k156/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 213,
+    "image_sha256": "578b32ef7b8672142e23bd154a381973f05ef226fce6b708793216cde3b096d3",
+    "reasons": [
+      "The prompt requests the child to be using all three gifts (basketball, dolls, piano) simultaneously, but the illustration only shows the child with a basketball and a piano. Dolls are missing.",
+      "The prompt specifies the child is 18 years old, but the child in the illustration appears much younger."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 18-year-old child happily using basketball, Dolls, and piano on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names. The child should be actively engaged with all three items - perhaps dribbling the basketball while looking at the dolls near the piano.'"
+  },
+  "k81": {
+    "group": "g4",
+    "id": "k81",
+    "name": "Riley",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k81/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 457,
+    "tokens_out": 144,
+    "image_sha256": "7f7228a9e04b52871b47dcc0b1713e7b836b013feeb1a44e71edcb2497500c25",
+    "reasons": [
+      "Speakers are not visible in the illustration.",
+      "The age of the child is not clearly 14 years old - appears younger."
+    ],
+    "fix": "Revise the prompt to explicitly state the speakers should be near the trampoline, and emphasize the child's age as a teenager (e.g., 'a 14-year-old with teenage features'). For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 14-year-old *teenager* happily using a Trampoline *with speakers nearby*, headphones, on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k181": {
+    "group": "g8",
+    "id": "k181",
+    "name": "Yuki",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k181/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "5d87ae56bf715ac986233f310721383f4e130b1630a93898174cb9422d6832e4",
+    "reasons": [],
+    "fix": ""
+  },
+  "k08": {
+    "group": "g1",
+    "id": "k08",
+    "name": "Freya",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k08/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 72,
+    "image_sha256": "fea1ada73ceefe919b4f21b64870efb70f06e5da090f8b52fbb2471d39efd55b",
+    "reasons": [
+      "The child is using roller skates, not ice skates.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Change 'ice skates' to 'roller skates' in the prompt to match the image. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k106": {
+    "group": "g5",
+    "id": "k106",
+    "name": "Felix",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k106/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 138,
+    "image_sha256": "353702245cb603708f4a62c2135f3d887dccf91aa06085d7079209055a4196cf",
+    "reasons": [
+      "The child is holding a string, but it's not clear they are *using* beads. The prompt specifically asks for the child to be actively using beads.",
+      "The child appears much younger than 18 years old."
+    ],
+    "fix": "Revise the prompt to emphasize the child actively stringing or creating something *with* the beads. For example: 'A cheerful 18-year-old child happily stringing colorful beads to make a necklace...'. Also, adjust the prompt to better reflect the age of the child, perhaps by adding details like height or clothing style that suggest an older teenager."
+  },
+  "k31": {
+    "group": "g2",
+    "id": "k31",
+    "name": "Victor",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k31/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 454,
+    "tokens_out": 191,
+    "image_sha256": "0808ee925ea3fc2bb76980547ef6df09b24964aa169bbfb6ea4f438a530a7191",
+    "reasons": [
+      "The child is only using the easel, not the skateboard and guitar as requested.",
+      "The scene is set in Abidjan, Côte d'Ivoire, but the architecture doesn't strongly reflect West African styles.",
+      "The child's age is not clearly 1 year old."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 1-year-old child happily using an easel, skateboard, and guitar on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses in a distinctly West African style, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and all three gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k21": {
+    "group": "g1-resume",
+    "id": "k21",
+    "name": "Bjorn",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k21/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 70,
+    "image_sha256": "48be91b17e1e29fa5ec1ab913062e5fcdf63820ed3e337101ec20354cdc52acf",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' or 'no artist marks' to reinforce the exclusion of any identifying marks on the illustration."
+  },
+  "k132": {
+    "group": "g6",
+    "id": "k132",
+    "name": "Max",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k132/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 143,
+    "image_sha256": "e4a6e1b8657cc61af0b8f72b3f8b04e8a3db1600ad1f22c6d742f36e6f6d70b3",
+    "reasons": [
+      "The child is holding a paintbrush, but it's not clear they are *using* art supplies. The prompt specifically asks for the child to be *using* them - actively painting, drawing, coloring, etc.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to emphasize the action of using art supplies. For example: 'A cheerful 5-year-old child actively painting with watercolors on a sunny morning in Abidjan, Côte d'Ivoire...' Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k57": {
+    "group": "g3",
+    "id": "k57",
+    "name": "Xander",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k57/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 161,
+    "image_sha256": "634f49df06cbb195888f97a93fba72ce82b7ab4f20a0a17a6e4258fbbdb177b6",
+    "reasons": [
+      "The basketball is missing.",
+      "Only one child is actively using a gift (the bike). The prompt requests a child *using* all three gifts (RC helicopter, basketball, Bike).",
+      "The child is using the RC helicopter, but it's flying above and not being *used* in the sense of being controlled by the child."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively interacting with all three gifts simultaneously or in a clear sequence within the scene. For example: 'A cheerful 4-year-old child happily playing with an RC helicopter, dribbling a basketball, and riding a bike on a sunny morning...'. Also, ensure both children are actively engaged with the gifts."
+  },
+  "k157": {
+    "group": "g7",
+    "id": "k157",
+    "name": "Daisy",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k157/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 191,
+    "image_sha256": "673d45658d5e7dbe7cc9a41d90c33ba4d142063f045847b02162e5081cc2126d",
+    "reasons": [
+      "The prompt requests the child to be using Musical instruments, skateboard, *and* tools. The illustration only shows the child using a skateboard.",
+      "The prompt specifies Abidjan, Côte d'Ivoire, and a lagoon in the distance. While the scene evokes West Africa, the lagoon is not clearly visible."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 2-year-old child happily using Musical instruments, a skateboard, and tools on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a visible lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k82": {
+    "group": "g4",
+    "id": "k82",
+    "name": "Eva",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k82/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 151,
+    "image_sha256": "280fd764ee31ab198e8dea52147d90eb2c9988c8e3f00433ccfc5b8026cd748e",
+    "reasons": [
+      "The child is looking *at* the RC helicopter, but is not actively *using* it (e.g., holding a remote control, operating it).",
+      "The age of the child is not clearly 17 years old. They appear much younger."
+    ],
+    "fix": "Revise the prompt to specifically state the child is holding a remote control and actively flying the helicopter. Also, specify details to make the child appear 17 years old (e.g., height, build, clothing style). For example: 'A 17-year-old child, tall and slender, wearing modern casual clothes, happily using a remote control to fly an RC helicopter...'"
+  },
+  "k182": {
+    "group": "g8",
+    "id": "k182",
+    "name": "Sara",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k182/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 460,
+    "tokens_out": 121,
+    "image_sha256": "cfe787d8cfa06c407c93ea203e76d5995f3c41bbfb778b3d252f06e8de938edc",
+    "reasons": [
+      "The prompt requests the child to be 'happily using design software' and 'Building blocks', but the illustration only shows the child with a soccer ball.",
+      "The design software and building blocks are missing from the scene."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be interacting with the design software and building blocks *in addition* to the soccer ball. For example: 'A cheerful 8-year-old child happily using design software *and* playing with building blocks, with a soccer ball nearby...'"
+  },
+  "k09": {
+    "group": "g1",
+    "id": "k09",
+    "name": "Leo",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k09/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 62,
+    "image_sha256": "f90f584368401024fc727083d3aee100ea9563c04bf5bdd88f1dbe047b83ad82",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' rule."
+    ],
+    "fix": "Add to the prompt: 'no signatures' or 'completely clean image, no signatures or watermarks'."
+  },
+  "k107": {
+    "group": "g5",
+    "id": "k107",
+    "name": "Kate",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k107/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 454,
+    "tokens_out": 161,
+    "image_sha256": "d7e742bc0c467da201a7e396a02184b630dda8b6dfa1fa2d2893af2a41f09239",
+    "reasons": [
+      "The child is holding a book, but it's not clearly a recipe book. It needs to be more obviously a cookbook with illustrations of food or ingredients.",
+      "The fairy wand is not visible. The child is holding something in their right hand, but it's not identifiable as a wand.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to emphasize the recipe book's appearance (e.g., 'a recipe book with colorful illustrations of fruits and vegetables'). Explicitly state the wand's appearance (e.g., 'a sparkling fairy wand'). Add 'no signatures' to the 'Must not show' list."
+  },
+  "k32": {
+    "group": "g2",
+    "id": "k32",
+    "name": "Leo",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k32/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 154,
+    "image_sha256": "b81499858d9343ac03812894b77affbe6079543b3f5fccb78d0f088528bb312a",
+    "reasons": [
+      "The child is using roller skates, but the Magic kit and Dance shoes are not visible.",
+      "The prompt asks for the child to be using *all* three gifts (Magic kit, roller skates, Dance shoes), not just one."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively using all three items simultaneously or in a way that clearly shows them. For example: 'A cheerful 13-year-old child happily performing a magic trick while wearing roller skates and dance shoes on a sunny morning in Abidjan, Côte d'Ivoire...' or 'A cheerful 13-year-old child juggling magic props while wearing roller skates and dance shoes...'"
+  },
+  "k22": {
+    "group": "g1-resume",
+    "id": "k22",
+    "name": "Maja",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k22/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 171,
+    "image_sha256": "014dee091b76608ccc6d464e42d1c2cfee28833b11bb421bd460834959709662",
+    "reasons": [
+      "The child is holding *a book*, not a diary. While similar, the prompt specifically requests a diary.",
+      "The child is not *using* the diary - they are holding it. They should be actively writing in it."
+    ],
+    "fix": "Revise the prompt to: \"Storybook scene: A warm watercolor children's storybook illustration: a cheerful 7-year-old child happily *writing in* a diary on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the diary clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.\" "
+  },
+  "k133": {
+    "group": "g6",
+    "id": "k133",
+    "name": "Kara",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k133/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 154,
+    "image_sha256": "ebeec085e68e9b0c17b1871a1cca45d48defe6660a3b7316e8310b1771c14f49",
+    "reasons": [
+      "The child is using a karaoke machine, but the fishing guide and jump rope are not visible.",
+      "The child appears much younger than 16 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be interacting with *all three* gifts (karaoke machine, fishing guide, and jump rope) simultaneously or in a way that they are all clearly present in the scene. Also, add 'a 16-year-old' to the prompt to ensure the age is correct. For example: 'A cheerful 16-year-old child happily using a Karaoke machine, studying a fishing guide, and holding a jump rope on a sunny morning...'"
+  },
+  "k58": {
+    "group": "g3",
+    "id": "k58",
+    "name": "Tina",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k58/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 465,
+    "tokens_out": 234,
+    "image_sha256": "51c2f0229352ee43cffcef642143a1a6e8b01ea2b28ca4616a562e05d6861c84",
+    "reasons": [
+      "The prompt requests the child to be using roller skates, patterns, a hula hoop, *and* tools. The illustration only shows roller skates. The other items are missing.",
+      "The child's age is specified as 17, but the illustration depicts a younger child."
+    ],
+    "fix": "Revise the prompt to explicitly request the inclusion of a hula hoop and tools alongside the roller skates. Also, specify details to make the child appear 17 years old (e.g., height, facial features). For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily using roller skates, a hula hoop, and tools, wearing patterned clothing on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k158": {
+    "group": "g7",
+    "id": "k158",
+    "name": "Jake",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k158/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 92,
+    "image_sha256": "ed59a6ad171c361cec554b01b44487973e2701a8c3a9f42e15fa4f565853656c",
+    "reasons": [
+      "Building blocks are not visible.",
+      "The child is looking *at* the helicopter, but not *using* it - they are not holding a controller or actively flying it."
+    ],
+    "fix": "Revise the prompt to specifically state the child is holding a controller and actively flying the RC helicopter. Add 'scattered building blocks around the child' to ensure they are present in the scene."
+  },
+  "k83": {
+    "group": "g4",
+    "id": "k83",
+    "name": "Henry",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k83/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 124,
+    "image_sha256": "c3229e811f433d11a15af504dfeeae0f31dc1b88a5a0b08b794bd1ebbd81477f",
+    "reasons": [
+      "The child is present, but is not using the Jewelry making kit or Sports equipment.",
+      "Tracks are not visible in the scene."
+    ],
+    "fix": "Revise the prompt to specifically instruct the AI to show the child *actively using* both the jewelry making kit *and* the sports equipment, and to include a visible track (running, cycling, etc.) in the scene. For example: 'A cheerful 14-year-old child happily *making jewelry with a kit and holding a basketball* on tracks on a sunny morning...'"
+  },
+  "k183": {
+    "group": "g8",
+    "id": "k183",
+    "name": "Lily",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k183/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 177,
+    "image_sha256": "c4eccaedb7a3f6e2f70ae23bc0bd44131c8612142fa423672309a32c6e72a6f0",
+    "reasons": [
+      "The child is using roller skates and there are flying toys, but the design software is missing. The prompt specifically states the child should be *using* design software.",
+      "The child is depicted as younger than 13 years old."
+    ],
+    "fix": "Revise the prompt to explicitly show the child interacting with a laptop or tablet displaying design software (e.g., a drawing program, coding interface). Also, specify the child's age more clearly, perhaps 'a 13-year-old child' or 'a teenager'. For example: 'A warm watercolor children's storybook illustration: a cheerful 13-year-old child happily using design software on a laptop, while also roller skating and with flying toys on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k10": {
+    "group": "g1",
+    "id": "k10",
+    "name": "Isla",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k10/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 107,
+    "image_sha256": "d3b200301e9864b9d9170ab587c0ce2bcdb883fdc7deddeb4834472a55bd61c0",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "The child is holding a book, but it's not clear they are *using* it - they are just holding it."
+    ],
+    "fix": "Revise the prompt to explicitly state 'the child is reading a storybook' or 'the child is engaged with a storybook' to ensure they are actively using it. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k108": {
+    "group": "g5",
+    "id": "k108",
+    "name": "Frank",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k108/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 464,
+    "tokens_out": 152,
+    "image_sha256": "8eb71733ca89e5cbb451b2da6f1fec31944db5be796ab3566d23534b03df9373",
+    "reasons": [
+      "The planetarium and tech gadgets are not clearly visible. While there's a device on the left, it's not clearly identifiable as 'tech gadgets' and there's no planetarium in sight.",
+      "The child is looking at a soccer ball but not *using* it, nor is the child actively using the bookcase."
+    ],
+    "fix": "Revise the prompt to specifically state how the child should be interacting with each item. For example: 'a child reading a book from the bookcase, looking through a planetarium telescope, playing with tech gadgets, and dribbling a soccer ball'. Also, emphasize the need for a clearly visible planetarium and a variety of tech gadgets."
+  },
+  "k23": {
+    "group": "g1-resume",
+    "id": "k23",
+    "name": "Arvid",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k23/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 66,
+    "image_sha256": "680831baaab0e0c9e1e45ed6fb084e02044caab407fa2d37d811617ca2f15bae",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' rule."
+    ],
+    "fix": "Add to the prompt: 'no signatures' or 'completely free of any text or markings' to reinforce the negative constraint."
+  },
+  "k33": {
+    "group": "g2",
+    "id": "k33",
+    "name": "Uma",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k33/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 139,
+    "image_sha256": "c7c5901c4f98eb57f904213f4e6d3ce2fdd82462c7803310de6412c94e1831c2",
+    "reasons": [
+      "The illustration shows a remote control car and speakers, but does not show dance shoes or baking supplies.",
+      "The child is using the car, but not the dance shoes, baking supplies or speakers."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be interacting with *all* of the gifts simultaneously or in a clearly visible arrangement. For example: 'A cheerful 13-year-old child happily using a Remote control car *while* wearing Dance shoes, with baking supplies nearby and speakers playing music on a sunny morning...'.  Also, emphasize the need for all items to be clearly visible."
+  },
+  "k134": {
+    "group": "g6",
+    "id": "k134",
+    "name": "Paul",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k134/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 464,
+    "tokens_out": 121,
+    "image_sha256": "fd3d1fb3699e24350db1fb17846aa7f514dcd24da14935fdbb269957d7284dff",
+    "reasons": [
+      "Space toys are not clearly visible.",
+      "The child is using a train set and puzzles, but space toys and horse toys are not prominent or clearly visible."
+    ],
+    "fix": "Revise the prompt to specifically request more visible space toys and horse toys alongside the train set and puzzles. For example: 'A cheerful 9-year-old child happily playing with a Train set, space toys (rockets, astronauts), puzzles, and Horse toys on a sunny morning... Ensure all toys are clearly visible and actively being used by the child.'"
+  },
+  "k59": {
+    "group": "g3",
+    "id": "k59",
+    "name": "Zoe",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k59/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 457,
+    "tokens_out": 99,
+    "image_sha256": "b3e561265f5308318faeeb6805923c308e0838c4b693b63dafbbfe31bd3b6217",
+    "reasons": [
+      "The child is wearing a ballet outfit, but is not using a hula hoop.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively using *both* the ballet outfit (dancing) *and* the hula hoop simultaneously or in a clear sequence within the image. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k159": {
+    "group": "g7",
+    "id": "k159",
+    "name": "Ian",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k159/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 447,
+    "tokens_out": 16,
+    "image_sha256": "d15035b8268cf027445fa4e95d972b18ba35f8bc2a8ab451e34952dde7230a49",
+    "reasons": [],
+    "fix": ""
+  },
+  "k84": {
+    "group": "g4",
+    "id": "k84",
+    "name": "Yara",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k84/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 128,
+    "image_sha256": "e4e437a00a2b548aeb397d97924ab0e5fd68c9b268b3c7a5a059328d43c23309",
+    "reasons": [
+      "The child is *near* the easel, but not actively *using* it. They are holding a paintbrush and looking at the canvas, but not painting or engaged with the easel in a way that demonstrates use.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically state the child should be *actively painting* on the easel, e.g., 'a cheerful 10-year-old child happily *painting on* an easel'. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k11": {
+    "group": "g1",
+    "id": "k11",
+    "name": "Hugo",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k11/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "aef799b2393e7a17ef4790f93e830dd35774b192854d3ec55a79cfc991ec46ef",
+    "reasons": [],
+    "fix": ""
+  },
+  "k184": {
+    "group": "g8",
+    "id": "k184",
+    "name": "Kara",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k184/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 452,
+    "tokens_out": 157,
+    "image_sha256": "5b5aa1205973108473c73d1bd0a3c80a58f1be42898322fa65addc24228a4269",
+    "reasons": [
+      "There is a signature in the bottom left corner of the image.",
+      "The prompt specifically requests a 'recipe book', but the image shows what appears to be a magazine or newspaper."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' and emphasize the need for a 'recipe book' with illustrations of food or recipes, not a generic book or magazine. For example: 'A warm watercolor children's storybook illustration: a cheerful 2-year-old child happily using a recipe book with colorful illustrations of food, Books on a sunny morning in Abidjan, Côte d'Ivoire... No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k109": {
+    "group": "g5",
+    "id": "k109",
+    "name": "Rose",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k109/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 86,
+    "image_sha256": "644b3dcb9d4655331f056f40c23afaea2d88a752cd2566269f72b3f64dc3e50b",
+    "reasons": [
+      "The star chart is missing.",
+      "The child is using a toy, not sports equipment."
+    ],
+    "fix": "Revise the prompt to specifically request the child using *both* sports equipment *and* a star chart. Be more specific about the sports equipment (e.g., 'playing football with a ball', 'using a basketball', 'playing tennis')."
+  },
+  "k24": {
+    "group": "g1-resume",
+    "id": "k24",
+    "name": "Alma",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k24/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 144,
+    "image_sha256": "4aa4bc9cbc7c46fee40d5ec3b8f1fe550866c9055155828fded31a85a19b9e70",
+    "reasons": [
+      "The prompt requests a child *using* the stuffed fox, but the image only shows the fox standing alone. There is no child present.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to emphasize the interaction between the child and the fox. For example: 'A warm watercolor children's storybook illustration: a cheerful 4-year-old child happily *playing with* a stuffed fox on a sunny morning in Abidjan, Côte d'Ivoire...'. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k34": {
+    "group": "g2",
+    "id": "k34",
+    "name": "Xara",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k34/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 457,
+    "tokens_out": 260,
+    "image_sha256": "2064011b560f4dbf48479b1162228c2c0351469cc244abdedf829afe93227d6d",
+    "reasons": [
+      "The prompt requests the child to be 17 years old, but the child appears much younger.",
+      "The prompt requests the child to be using a chess set, fabric, and binoculars, but the illustration only shows the chess set. The fabric and binoculars are missing.",
+      "The prompt requests the scene to be in Abidjan, Côte d'Ivoire, but the illustration doesn't strongly convey this location beyond the palm trees and colorful houses. More specific architectural details or landmarks would help.",
+      "The prompt requests 'soft golden morning light' but the light is more of a general bright light."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily using a chess set *alongside* fabric and binoculars on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. Include specific architectural details of Abidjan. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k135": {
+    "group": "g6",
+    "id": "k135",
+    "name": "Xara",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k135/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 128,
+    "image_sha256": "8a62ee2246f3614fc4838b9010d306a2f2cd01f89ca8fca745ba8f0eb853b15b",
+    "reasons": [
+      "The illustration shows an astronaut costume, but not a gaming console or a skateboard.",
+      "The prompt asks for the child to be *using* all three items, but the child is just wearing the costume."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively using all three items simultaneously or in a clear, visible way. For example: 'A cheerful 9-year-old child happily wearing an astronaut costume while playing a gaming console *and* standing on a skateboard on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k160": {
+    "group": "g7",
+    "id": "k160",
+    "name": "Jake",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k160/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 460,
+    "tokens_out": 89,
+    "image_sha256": "59cbd403a54137199c7135e7b73a4a41dd0c6074ce7de07cacc0ef3ca5ed60a6",
+    "reasons": [
+      "The child is wearing a princess dress and roller skates, but is not using a star chart.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically state the child should be *actively using* the star chart while wearing the princess dress and roller skates. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k60": {
+    "group": "g3",
+    "id": "k60",
+    "name": "Iris",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k60/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 451,
+    "tokens_out": 198,
+    "image_sha256": "0f243d02e42604f80e96b4b55dacffd5f0a996e2d6b0a1cb888023665043372d",
+    "reasons": [
+      "The prompt specifies the child should be 18 years old, but the child appears much younger.",
+      "The prompt specifies 'filament' must be shown, but it is not present in the image.",
+      "The child is looking *at* the drone, but not *using* it - there's no controller or indication of operation."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 18-year-old child happily *operating* a Drone *and holding filament*, on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k85": {
+    "group": "g4",
+    "id": "k85",
+    "name": "Kara",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k85/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 447,
+    "tokens_out": 16,
+    "image_sha256": "c3955d5f9da5b184cc75977953a78c3f305abd7ccc7b3bd9ccef48b61c29d18d",
+    "reasons": [],
+    "fix": ""
+  },
+  "k12": {
+    "group": "g1",
+    "id": "k12",
+    "name": "Vera",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k12/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 114,
+    "image_sha256": "f18fbb144510295feef9188149b085a6304ed8204c084f19339a2521b3b369e3",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "The child is *holding* a camera, but not actively *using* it (e.g., looking through the viewfinder, taking a picture)."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively using the camera (e.g., 'the child looking through the camera viewfinder, about to take a picture'). Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k185": {
+    "group": "g8",
+    "id": "k185",
+    "name": "Ethan",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k185/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 176,
+    "image_sha256": "16fe2a0792ca04c8276c78e7166ff1b38ca6b082f90e47a639a9a9ca2f2dbbc4",
+    "reasons": [
+      "The dollhouse is missing.",
+      "The child is not clearly interacting with all the gifts (robots, speakers, dollhouse, music player). They are holding a phone, not interacting with the robots or dollhouse.",
+      "The scene doesn't clearly depict Abidjan, Côte d'Ivoire. While there are colorful houses and palm trees, it lacks specific architectural or cultural details to strongly suggest the location."
+    ],
+    "fix": "Revise the prompt to specifically request the child interacting with *all* the gifts (robots, speakers, dollhouse, music player) simultaneously or in a clear sequence. Add details to the prompt to emphasize the Abidjan, Côte d'Ivoire setting, such as specific architectural styles, clothing, or landmarks. Explicitly request the inclusion of a dollhouse in the scene."
+  },
+  "k110": {
+    "group": "g5",
+    "id": "k110",
+    "name": "Bob",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k110/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 457,
+    "tokens_out": 170,
+    "image_sha256": "5943bee461f6c6470b202607482f466068a2ffb5e8a86b7e5bca4bde21acb7fa",
+    "reasons": [
+      "The child is using a tea set, but the jewelry making kit is not clearly visible. There are beads around, but it's not clear they are part of a kit or just scattered.",
+      "The age of the child is not clearly 16 years old. They appear much younger."
+    ],
+    "fix": "Refine the prompt to emphasize the jewelry making kit. Specifically request that the kit is open and being actively used, with beads being strung or components being assembled. Also, adjust the prompt to better reflect a 16-year-old's appearance (e.g., more mature facial features, clothing style). For example: 'A 16-year-old child happily using a fully visible Jewelry making kit *and* a tea set...'"
+  },
+  "k25": {
+    "group": "g1-resume",
+    "id": "k25",
+    "name": "Will",
+    "job_id": "aijob-e00b0647x38ngk3f72",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1-resume/cards/k25/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 167,
+    "image_sha256": "f8390f457e7cc6c99c9c63d67cc50de53e2d1278a6fc19645dd3af319c63831e",
+    "reasons": [
+      "The child is holding *a* book, but is not actively *using* books (reading, studying, etc.).",
+      "The signature in the bottom right corner violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to specifically request the child to be *reading* or *engaged with* the books, not just holding one. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily *reading* Books on a sunny morning in Abidjan, Côte d'Ivoire... No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k35": {
+    "group": "g2",
+    "id": "k35",
+    "name": "Ian",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k35/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 446,
+    "tokens_out": 210,
+    "image_sha256": "bcdcd23de8ce30e46e958963dbcccbe8db204803abf445e1d34491de427c6d0b",
+    "reasons": [
+      "The prompt specifies the child should be *using* patterns, but the child is simply *wearing* a patterned shirt. The patterns are not being actively used in a creative way (e.g., drawing, painting, building with patterned blocks).",
+      "The prompt asks for a 'gift' to be clearly visible, but there is no gift in the image."
+    ],
+    "fix": "Revise the prompt to be: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 5-year-old child happily *creating with* patterns on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. The child is using patterned blocks to build a tower. Vibrant West African colors, whimsical picture-book style, the child and the patterned blocks clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k136": {
+    "group": "g6",
+    "id": "k136",
+    "name": "Ethan",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k136/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 190,
+    "image_sha256": "1fcc15758578324b3479cac14e7c2fb1eb5af320fd01aa0d5e1831a224a35823",
+    "reasons": [
+      "The child is shown with comic books and flying toys, but the sewing kit is missing.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the sewing kit needs to be visible and in use by the child. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 18-year-old child happily using comic books, Sewing kit, flying toys on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k161": {
+    "group": "g7",
+    "id": "k161",
+    "name": "Frank",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k161/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 175,
+    "image_sha256": "fb534344d60849b7b7ddc9848a96ed05b91b5ea79a5690dd53df4d334e9d7c90",
+    "reasons": [
+      "The illustration shows a child using a guitar, but does not show the child using design software or a recipe book.",
+      "The age of the child is not clearly 16 years old."
+    ],
+    "fix": "Revise the prompt to explicitly request the inclusion of design software (e.g., a laptop with design software open) and a recipe book, and to emphasize the child's age as 16 (e.g., 'a 16-year-old with features suggesting that age'). For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 16-year-old child happily using a guitar, design software on a laptop, and a recipe book on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k86": {
+    "group": "g4",
+    "id": "k86",
+    "name": "Zoe",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k86/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 108,
+    "image_sha256": "79187c6ae9539ab8720f31b9c4dec016f25fdc8ea528a7c18209745483c40006",
+    "reasons": [
+      "The child is holding *something* but it is not clearly a star chart. It's ambiguous and could be anything.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to specifically state the child is actively *looking at* or *marking* a star chart. Emphasize the star chart's features (constellations, stars, etc.). Add 'no signatures' to the 'Must not show' list."
+  },
+  "k61": {
+    "group": "g3",
+    "id": "k61",
+    "name": "Frank",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k61/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 167,
+    "image_sha256": "c4b8b0a88d9fe18bbaa7caecb49b0a8d71c3e6edc0f951feb32a8ead0eb5c8e1",
+    "reasons": [
+      "The illustration only shows the child using puzzles. It does not show the child using video games, a fishing guide, or dolls as requested.",
+      "The child appears much younger than 18 years old."
+    ],
+    "fix": "Revise the prompt to specifically request the inclusion of all four gifts (puzzles, video games, fishing guide, and dolls) being used by the child. Also, specify that the child should appear to be 18 years old. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 18-year-old child happily using puzzles, playing video games, consulting a fishing guide, and playing with dolls on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k13": {
+    "group": "g1",
+    "id": "k13",
+    "name": "Nils",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k13/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 450,
+    "tokens_out": 16,
+    "image_sha256": "59d13a06749d3a7a568234225c9bc4e9bbbe62cda982e6d6e96b0fa4d7993c99",
+    "reasons": [],
+    "fix": ""
+  },
+  "k186": {
+    "group": "g8",
+    "id": "k186",
+    "name": "Charlie",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k186/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 180,
+    "image_sha256": "18bba0b4cba76d85f325d9349cd008c0d0da5bbbb4b60327875f6474af0f9b83",
+    "reasons": [
+      "The illustration only shows a microphone being used. It does not show a microscope, binoculars, or a photo album.",
+      "The age of the child is not clearly 16 years old."
+    ],
+    "fix": "Revise the prompt to explicitly request all four items (microphone, microscope, binoculars, and photo album) to be visible and in use by the child. Add details to the child's appearance to suggest they are 16 years old (e.g., height, facial features). For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 16-year-old child happily using a microphone, *while also looking through a microscope, holding binoculars, and flipping through a photo album* on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k111": {
+    "group": "g5",
+    "id": "k111",
+    "name": "Diana",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k111/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 245,
+    "image_sha256": "843618caa527bd24640612778f08b75421d15b6b44780b614a4b409ef13fc062",
+    "reasons": [
+      "The prompt requests the child to be using tracks, scrapbook, tools, and a camera. The illustration shows a child with a boombox and what appears to be a spiral track toy, but does not show a scrapbook or tools, and the camera is missing.",
+      "The prompt specifies Abidjan, Côte d'Ivoire, and while the scene has West African colors and palm trees, it doesn't strongly convey the specific location."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 6-year-old child happily using tracks, a scrapbook, tools, and a camera on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. The child should be actively engaged with all four items - laying down tracks, adding to a scrapbook, holding tools, and taking a photo. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k137": {
+    "group": "g6",
+    "id": "k137",
+    "name": "Tina",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k137/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 449,
+    "tokens_out": 16,
+    "image_sha256": "b1b81d172a588b11a52aad55a5ca0bfe5dc32a27202ac6d3e2e2ab600a2ac0d1",
+    "reasons": [],
+    "fix": ""
+  },
+  "k36": {
+    "group": "g2",
+    "id": "k36",
+    "name": "Yuki",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k36/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 446,
+    "tokens_out": 147,
+    "image_sha256": "10d9315b2967db227d0909f4a19338bbed5dc284b93aa4a75b7c915f294d619d",
+    "reasons": [
+      "The child is holding a red cord, but it is not clear that it is filament. The prompt specifically requests the child to be *using* filament, implying some activity with it, not just holding it.",
+      "There is a signature in the bottom right corner, violating the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to be more specific about how the child is using the filament. For example: 'A cheerful 4-year-old child happily *building something with* filament...' or '...happily *creating art with* filament...'. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k162": {
+    "group": "g7",
+    "id": "k162",
+    "name": "Mia",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k162/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 190,
+    "image_sha256": "ed73d64f5339e4083fdc5a1a892dec1c1f6709016846ca3ab180f81a057ce02e",
+    "reasons": [
+      "The child is holding a single paintbrush, but the prompt specifically requests 'drawing supplies' - implying more than one item (e.g., pencils, crayons, a sketchbook).",
+      "The drawing supplies are not being *used* - the child is simply holding them."
+    ],
+    "fix": "Refine the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 12-year-old child happily *drawing with* drawing supplies (pencils, crayons, and a sketchbook) on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k87": {
+    "group": "g4",
+    "id": "k87",
+    "name": "Alex",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k87/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 61,
+    "image_sha256": "5a8c49090472c4c44a943a072667884a44f79f0056136f3b94b0c7824d8057a3",
+    "reasons": [
+      "There is lettering visible on the blue house in the background."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no writing on any surfaces' or 'no text on buildings' to prevent the generation of lettering in the scene."
+  },
+  "k62": {
+    "group": "g3",
+    "id": "k62",
+    "name": "Ethan",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k62/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 447,
+    "tokens_out": 16,
+    "image_sha256": "08bf211ebd114c875f7643b768726c8231056ebfc9d2eb9051e6c990478818e3",
+    "reasons": [],
+    "fix": ""
+  },
+  "k187": {
+    "group": "g8",
+    "id": "k187",
+    "name": "Zara",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k187/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 135,
+    "image_sha256": "ca3711b962f8b309069c4dcf769185fbc510008a48a1b614ad9417ec07399067",
+    "reasons": [
+      "The prompt asks for both a Jewelry making kit *and* puzzles, but the illustration only shows puzzles.",
+      "The child appears younger than 15 years old."
+    ],
+    "fix": "Revise the prompt to specifically request both a jewelry making kit *and* puzzles being used by a 15-year-old child. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 15-year-old child happily using a Jewelry making kit *and* working on puzzles on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k14": {
+    "group": "g1",
+    "id": "k14",
+    "name": "Astrid",
+    "job_id": "aijob-e00yp22q9wn4d5ej3m",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g1/cards/k14/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 153,
+    "image_sha256": "c7710bf25e3017369d25790c513c2f1f1b7e46a775f31b12085dab91034930ae",
+    "reasons": [
+      "The prompt specifically requests a child *using* a dollhouse, but the child is simply standing and looking at something off-camera. The dollhouse is missing.",
+      "There appears to be a signature in the bottom right corner, which violates the 'Must not show' requirement."
+    ],
+    "fix": "Revise the prompt to explicitly state the child is actively playing with the dollhouse, for example: 'A warm watercolor children's storybook illustration: a cheerful 6-year-old child happily *playing with* a dollhouse on a sunny morning in Abidjan, Côte d'Ivoire...'. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k112": {
+    "group": "g5",
+    "id": "k112",
+    "name": "Diana",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k112/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 139,
+    "image_sha256": "1eb6fb4cdf799d2fd66e312b4474c46af059a58df1127de8e0f85d352474d2b7",
+    "reasons": [
+      "The star chart and construction toys are present but not being *used* by the child. The child is only playing the guitar.",
+      "The scene is set in Abidjan, Côte d'Ivoire, but the architecture doesn't strongly reflect West African styles."
+    ],
+    "fix": "Revise the prompt to specifically state the child is actively engaging with all three gifts: 'A cheerful 4-year-old child happily *looking at* a star chart, *playing* a guitar, and *building with* construction toys...'. Also, add 'colorful West African architecture' to the prompt to emphasize the location."
+  },
+  "k138": {
+    "group": "g6",
+    "id": "k138",
+    "name": "Bella",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k138/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 175,
+    "image_sha256": "b190de3d7c95c05deb70ad7d27ceb7169d7952604731ab6723a1a0cdadd23564",
+    "reasons": [
+      "The gaming console is missing from the illustration.",
+      "The child is using roller skates, but the gaming console is not visible anywhere in the scene."
+    ],
+    "fix": "Add a gaming console to the scene, perhaps being held by the child or nearby. Re-prompt with: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 10-year-old child happily using roller skates *and holding a gaming console* on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k37": {
+    "group": "g2",
+    "id": "k37",
+    "name": "Paul",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k37/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 181,
+    "image_sha256": "a97bb1bd0ada30add03d6f47dff210850c9d6b81f2c7b8ff6c27dad1e179e094",
+    "reasons": [
+      "The brief asks for the child to be using a Telescope, guitar, binoculars, *and* a stable playset. The image only shows a telescope and a guitar. The binoculars and stable playset are missing.",
+      "The age of the child is specified as 15, but the child appears much younger in the illustration."
+    ],
+    "fix": "Revise the prompt to explicitly state all four items (Telescope, guitar, binoculars, stable playset) must be visible and in use by the child. Add 'a 15-year-old' to the beginning of the prompt to reinforce the age requirement. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 15-year-old child happily using Telescope, guitar, binoculars, stable playset...'"
+  },
+  "k163": {
+    "group": "g7",
+    "id": "k163",
+    "name": "Will",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k163/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 124,
+    "image_sha256": "85ec58539e53416431d7a856685d4815d7316a900579bc8064f89f4170343877",
+    "reasons": [
+      "Dinosaurs and construction toys are not clearly visible. While there are toys near the bookcase, they are not distinctly dinosaurs or construction toys.",
+      "The child is using the bookcase, but the other requested items are not prominent enough."
+    ],
+    "fix": "Revise the prompt to emphasize the visibility of the dinosaurs and construction toys. Specifically, add 'clearly visible dinosaurs and construction toys are being played with near the bookcase' to the prompt. Also, add 'the child is actively interacting with the dinosaurs and construction toys' to ensure they are a focal point."
+  },
+  "k88": {
+    "group": "g4",
+    "id": "k88",
+    "name": "Quinn",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k88/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 143,
+    "image_sha256": "d535e0106af5c89c71987b404aa9ad72e1250128092675a994448068f9b71f04",
+    "reasons": [
+      "The child is holding puzzle *pieces*, but is not actively *using* the puzzle - they are not assembling it. The prompt specifically requests the child 'happily using puzzles'.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to emphasize the child actively assembling the puzzle, and specify a more accurate age range or description for the child's appearance. For example: 'A warm watercolor children's storybook illustration: a cheerful teenager (around 17 years old) happily *assembling* a puzzle on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k63": {
+    "group": "g3",
+    "id": "k63",
+    "name": "Zara",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k63/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 186,
+    "image_sha256": "60be1e76a638a290de3508db8a5887940e4696c2e71de66490828274c70d900f",
+    "reasons": [
+      "The child is holding a musical instrument (a trumpet), but is not *using* it - they are simply holding it. The prompt specifically requests the child 'happily using' the instruments.",
+      "The prompt asks for 'Musical instruments' (plural) but only one is visible."
+    ],
+    "fix": "Rewrite the prompt to be: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 7-year-old child happily *playing* Musical instruments on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the instruments clearly visible. Show multiple musical instruments. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k113": {
+    "group": "g5",
+    "id": "k113",
+    "name": "Iris",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k113/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 175,
+    "image_sha256": "10d57d0303f0bf07e174a5b48c082cb318fae8edf46343101eddb290fbbdffd9",
+    "reasons": [
+      "The child is holding a bucket and a liquid, but it's not clear they are *using* science experiments. The prompt specifically asks for the child to be actively engaged with science experiments.",
+      "The 'gift' (science experiments) is not clearly visible - it's just a bucket and liquid."
+    ],
+    "fix": "Revise the prompt to be more specific about the science experiments. For example: 'A cheerful 12-year-old child happily *conducting* a simple science experiment (e.g., a baking soda volcano, a crystal growing experiment) on a sunny morning in Abidjan, Côte d'Ivoire...'. Also, explicitly state what the experiments should look like.  Add 'The science experiment should be clearly visible and the child should be interacting with it.'"
+  },
+  "k188": {
+    "group": "g8",
+    "id": "k188",
+    "name": "Yuki",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k188/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 183,
+    "image_sha256": "1b3fb90a77e2f168503b515d09ce1c7e94f1b33edc3b1f35325f0dad1cc5ca31",
+    "reasons": [
+      "The prompt specifically requests 'riding boots' which are not visible in the image. The child is wearing sneakers.",
+      "The sports equipment is limited to a basketball and a small disc - the prompt asks for 'Sports equipment' which implies a wider range or more specific equipment."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 11-year-old child happily using Sports equipment *and wearing riding boots* on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k38": {
+    "group": "g2",
+    "id": "k38",
+    "name": "Isla",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k38/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 122,
+    "image_sha256": "50e4be737db9964861cb8e112b91498ef69eb50a53a4904a94b1b316bf96cecd",
+    "reasons": [
+      "The illustration shows a child using design software, but does not show a star chart, coding kit, or sewing kit.",
+      "The prompt requests all four gifts to be visible."
+    ],
+    "fix": "Revise the prompt to explicitly state that all four gifts (design software, star chart, coding kit, and sewing kit) should be present in the scene and visible near the child. For example: 'A cheerful 10-year-old child happily using design software, alongside a star chart, coding kit, and sewing kit...'"
+  },
+  "k139": {
+    "group": "g6",
+    "id": "k139",
+    "name": "Kara",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k139/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 176,
+    "image_sha256": "02bf6af88e88c5734bf2e5a8a72e1e291aa94436b50215960be6eef8007decee",
+    "reasons": [
+      "The child is holding fabric, but is not *using* it. The prompt specifically asks for the child to be 'happily using fabric'.",
+      "The age of the child is not clearly 17 years old. They appear much younger."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily *sewing with* fabric on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the fabric clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k164": {
+    "group": "g7",
+    "id": "k164",
+    "name": "Maya",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k164/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 134,
+    "image_sha256": "b23c77679e86b0936c8fa7e64f39a53a12c1a66dd6c5b8f3b9b8692872904d09",
+    "reasons": [
+      "The child is not wearing dance shoes.",
+      "The child is not *using* the dance shoes - they are not visible on the child's feet or being interacted with."
+    ],
+    "fix": "Revise the prompt to specifically state the child is wearing and actively using the dance shoes. For example: 'A warm watercolor children's storybook illustration: a cheerful 7-year-old child happily *wearing and using* Dance shoes on a sunny morning in Abidjan, Côte d'Ivoire...'.  Emphasize the action of 'using' and the visibility of the shoes."
+  },
+  "k89": {
+    "group": "g4",
+    "id": "k89",
+    "name": "Tara",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k89/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 196,
+    "image_sha256": "365bb533dcc89b2d0f3f1b9572f85aa8f6687d1d753a563522ee5349bab8bc7a",
+    "reasons": [
+      "The child is using speakers, but the fishing guide and camping gear are not clearly visible or integrated into the scene. The camping gear is represented by a small tent and a bag, which is not prominent enough. The fishing guide is represented by a fishing rod, but it's not clear it's a 'guide' and is very minimal.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to emphasize the integration of all three gifts (speakers, fishing guide, and camping gear) into the scene. Specifically, ask for the fishing guide to be more clearly represented (e.g., a person helping the child fish, or a detailed fishing guide book). Also, ask for the camping gear to be more prominent and integrated into the scene (e.g., a small campsite setup). Add 'no signatures' to the 'Must not show' list."
+  },
+  "k64": {
+    "group": "g3",
+    "id": "k64",
+    "name": "Daisy",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k64/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 453,
+    "tokens_out": 16,
+    "image_sha256": "8531d892bdc75fc42ea63c0b9ecdbc81cc6ac48c72a2b971767470bb1ccf4249",
+    "reasons": [],
+    "fix": ""
+  },
+  "k114": {
+    "group": "g5",
+    "id": "k114",
+    "name": "Lily",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k114/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 94,
+    "image_sha256": "e32780c344ddabdbb62455e4caf81d0085645aacdede6849739e77afc47a60cd",
+    "reasons": [
+      "The scrapbook is missing from the scene.",
+      "The child is using headphones and building blocks, but the scrapbook is not visible."
+    ],
+    "fix": "Add a scrapbook next to the child, partially open, showing some colorful pages. Re-emphasize the inclusion of all three gifts in the prompt: 'a cheerful 5-year-old child happily using headphones, a scrapbook, and building blocks...'"
+  },
+  "k39": {
+    "group": "g2",
+    "id": "k39",
+    "name": "Owen",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k39/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 464,
+    "tokens_out": 118,
+    "image_sha256": "4ee810b9adcf4be770f150fffccfeae4cec6eaf36b47271811fa43eb68a44c81",
+    "reasons": [
+      "The illustration shows a child in a ballet outfit, but does not show the child using crafts, video games, or sports equipment as requested.",
+      "There is lettering/signature at the bottom of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state that the child should be interacting with *all* of the listed items (crafts, ballet outfit, video games, and sports equipment) simultaneously or in a clearly visible arrangement. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k189": {
+    "group": "g8",
+    "id": "k189",
+    "name": "Brooke",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k189/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 193,
+    "image_sha256": "4e29bd9d09176859f20ff47f97166b151cd72306f88026ba4d58dfa4838f1478",
+    "reasons": [
+      "The illustration does not show a Karaoke machine or Dinosaurs.",
+      "The child is wearing a ballet outfit, but is not *using* it in a way that demonstrates ballet (e.g., dancing).",
+      "The age of the child is not clearly 17 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively using all three items (ballet outfit - dancing, karaoke machine - singing into it, dinosaurs - interacting with them). Add 'actively' before 'using' in the 'Must show' section. Also, specify details to make the child appear 17 years old (e.g., height, facial features). For example: 'Must show: a 17-year-old child actively using a ballet outfit (dancing), a Karaoke machine (singing into it), and Dinosaurs (playing with them).'"
+  },
+  "k140": {
+    "group": "g6",
+    "id": "k140",
+    "name": "Owen",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k140/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 226,
+    "image_sha256": "0d79498f12056aaf60c101df035582978269b9d53640d1c7188e7854bc4d7a92",
+    "reasons": [
+      "The child is using a balloon, not a fairy wand.",
+      "The child appears to be around 8-10 years old, not 14.",
+      "The dinosaurs are present, but are very small and blend into the background, making them not clearly visible."
+    ],
+    "fix": "Revise the prompt to specifically request a 'fairy wand' instead of a generic 'gift', specify the child's age as '14 years old', and emphasize the dinosaurs should be prominent and clearly visible. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 14-year-old child happily using a fairy wand, with several clearly visible Dinosaurs on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the fairy wand clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k165": {
+    "group": "g7",
+    "id": "k165",
+    "name": "Vera",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k165/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 454,
+    "tokens_out": 126,
+    "image_sha256": "015160ef21031b5f6fa0da0c74ca3d1979e3df803ff1c7206df3ddb400781d0b",
+    "reasons": [
+      "The prompt asks for 'riding boots' but the child is riding a horse directly, not wearing boots.",
+      "The prompt asks for 'Horse toys' but the image only shows a horse, not toys."
+    ],
+    "fix": "Revise the prompt to specifically request the child *wearing* riding boots while interacting with horse toys. For example: 'A warm watercolor children's storybook illustration: a cheerful 7-year-old child happily wearing riding boots and playing with horse toys on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k65": {
+    "group": "g3",
+    "id": "k65",
+    "name": "Kate",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k65/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 114,
+    "image_sha256": "91dfbd3e73418c8e8428240e08f16d84c46b8431eff495a4888fb37cfb052672",
+    "reasons": [
+      "The child is not using the dance shoes, scrapbook, or chess set. They are simply standing there.",
+      "The gifts are not visible in the scene."
+    ],
+    "fix": "Revise the prompt to specifically state the child is *actively* using the dance shoes (perhaps dancing), working on the scrapbook, or playing chess. Add 'The child is dancing in dance shoes, working on a scrapbook, and playing chess' to the prompt. Also, ensure the items are clearly visible within the scene."
+  },
+  "k90": {
+    "group": "g4",
+    "id": "k90",
+    "name": "Gina",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k90/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 465,
+    "tokens_out": 235,
+    "image_sha256": "32945b50393bf19f67f05c32ba734d9c5480bfc1d92000ebd8d38815abfe5778",
+    "reasons": [
+      "The prompt requests 'Musical instruments, tracks' but these are not clearly visible in the image. Only a karaoke machine and chess set are present.",
+      "The child is not 'happily using' the karaoke machine or chess set - they are standing behind it, looking at it.",
+      "The prompt specifies a 13-year-old child, but the child appears younger than 13."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 13-year-old child happily singing into a microphone connected to a Karaoke machine, with Musical instruments (e.g., a guitar, drum) and music tracks visible nearby, and a chess set also present on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k40": {
+    "group": "g2",
+    "id": "k40",
+    "name": "Peter",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k40/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 449,
+    "tokens_out": 16,
+    "image_sha256": "df6a0afd7441dd6aeb3533bca90c8d16a4b215a5cd75adc33c46ea3acf57885e",
+    "reasons": [],
+    "fix": ""
+  },
+  "k115": {
+    "group": "g5",
+    "id": "k115",
+    "name": "Uma",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k115/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 119,
+    "image_sha256": "574eac57606d9c6d506f254d30ddc8a80ded2aaa4674186755a212c96ff0fb80",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "The child is holding a light source, but it is not clearly a 'reading lamp' - it appears more like a handheld torch or lantern."
+    ],
+    "fix": "Revise the prompt to explicitly state 'a child using a reading lamp, a lamp designed for reading, with a shade and base' and add 'no signatures' to the 'Must not show' list. Also, emphasize the lamp should be a typical reading lamp, not a torch."
+  },
+  "k190": {
+    "group": "g8",
+    "id": "k190",
+    "name": "Eva",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k190/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 454,
+    "tokens_out": 138,
+    "image_sha256": "624dec3d399883331bee9aaff7f415d67320999e6d8563e0b22e80c33341d32b",
+    "reasons": [
+      "The child is holding a book, not a photo album.",
+      "The racing track is not visible."
+    ],
+    "fix": "Revise the prompt to specifically state the child is looking *at* and interacting with a photo album, and to include a visible racing track, perhaps as a small track in the foreground or a larger one in the distance. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 7-year-old child happily looking at a photo album while standing near a small racing track on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k141": {
+    "group": "g6",
+    "id": "k141",
+    "name": "Xara",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k141/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 127,
+    "image_sha256": "24007dd733b3c49893739262fcf5a96a45580e35e7d1f466f33e05299f286dc7",
+    "reasons": [
+      "The illustration does not show the child *using* the dollhouse. The child is simply standing near colorful houses.",
+      "The dollhouse is not visible in the illustration."
+    ],
+    "fix": "Revise the prompt to specifically state the child is actively playing with the dollhouse, and ensure the dollhouse is clearly visible in the scene. For example: \"A warm watercolor children's storybook illustration: a cheerful 8-year-old child happily *playing with a dollhouse* on a sunny morning in Abidjan, Côte d'Ivoire...\""
+  },
+  "k66": {
+    "group": "g3",
+    "id": "k66",
+    "name": "Nora",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k66/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 139,
+    "image_sha256": "c36f1bfff092dd15fc8b65e4b92de7be9c6ed23d384f9ee39ef3ead8dab6c253",
+    "reasons": [
+      "The child is present, but is not interacting with the dollhouse, model cars, or dolls as requested. They are simply standing and facing forward.",
+      "The dollhouse, model cars, and dolls are not visible in the image."
+    ],
+    "fix": "Revise the prompt to specifically state the child *must be actively playing with* the dollhouse, model cars, and dolls. For example: 'A cheerful 15-year-old child happily *playing with* a dollhouse, model cars, and dolls...'. Also, ensure the dollhouse, model cars and dolls are clearly visible within the scene."
+  },
+  "k166": {
+    "group": "g7",
+    "id": "k166",
+    "name": "Liam",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k166/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 154,
+    "image_sha256": "6f3c32aab7da50f0ebdf4d2fd8063b0932f2b8f25ca02cf935b5dcd65725758f",
+    "reasons": [
+      "The child is not using all the gifts. The scrapbook and dance shoes are not visible or being used.",
+      "The child appears much younger than 15 years old."
+    ],
+    "fix": "Revise the prompt to emphasize the child actively using *all* the gifts (construction toys, scrapbook, and dance shoes) simultaneously or in a clear arrangement showing all three. Also, specify details to make the child appear 15 years old, such as height, build, and facial features. For example: 'A 15-year-old child with a lanky build and developing features happily using construction toys while also having a scrapbook open and dance shoes nearby, suggesting a transition between activities.'"
+  },
+  "k91": {
+    "group": "g4",
+    "id": "k91",
+    "name": "Ian",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k91/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 452,
+    "tokens_out": 16,
+    "image_sha256": "06c868a679b884a23de7ff441c47d34c63b607645c1418db9e9f820f52742192",
+    "reasons": [],
+    "fix": ""
+  },
+  "k41": {
+    "group": "g2",
+    "id": "k41",
+    "name": "Uma",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k41/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 188,
+    "image_sha256": "553c06081600a369466f99f9ee55038eb4b79584966759981ebc0a1a9f1938de",
+    "reasons": [
+      "The child is holding something, but it's not clearly identifiable as a Magic kit, Video games, tech gadgets, or flying toys. It's ambiguous.",
+      "The image shows flying toys, but doesn't clearly show the child *using* any of the requested items (Magic kit, Video games, tech gadgets).",
+      "The child is not clearly 15 years old."
+    ],
+    "fix": "Revise the prompt to be more specific about what the child is doing with the gifts. For example: 'A cheerful 15-year-old child happily performing a magic trick with a Magic kit, while also glancing at a video game controller and a flying toy drone hovering nearby, on a sunny morning in Abidjan, Côte d'Ivoire...' Also, emphasize the age of the child in the prompt to ensure it's depicted accurately."
+  },
+  "k116": {
+    "group": "g5",
+    "id": "k116",
+    "name": "Nora",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k116/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 447,
+    "tokens_out": 16,
+    "image_sha256": "3c0e69ec588e6975ae06135f1001c754356d31d143747459fc980ab004f880ee",
+    "reasons": [],
+    "fix": ""
+  },
+  "k191": {
+    "group": "g8",
+    "id": "k191",
+    "name": "Bella",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k191/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 159,
+    "image_sha256": "62c9385d74b881723c7aa57f0639400f62dfacede2cb04bbe72a84c4674a1a11",
+    "reasons": [
+      "The child is present, but is not using a planetarium. The prompt specifically requests the child *using* a planetarium.",
+      "The scene is generally well-aligned with the brief, but the core element of the child interacting with the planetarium is missing."
+    ],
+    "fix": "Revise the prompt to explicitly state the child is actively looking *into* or *operating* a planetarium. For example: 'A cheerful 15-year-old child happily looking into a planetarium on a sunny morning in Abidjan, Côte d'Ivoire...' or 'A cheerful 15-year-old child happily operating a planetarium on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k142": {
+    "group": "g6",
+    "id": "k142",
+    "name": "Tom",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k142/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 135,
+    "image_sha256": "81e84c7f35f5f54fc7933dd78f68626abf64ca67f81bff8f43b5206f67ea23b4",
+    "reasons": [
+      "The illustration shows a tent, model cars, and a child, but does not show a train set or books.",
+      "The child is not *using* the items, they are just present near them."
+    ],
+    "fix": "Revise the prompt to specifically state the child is actively playing with all the items. Add 'with a train set and books visible near the child' to the prompt. Emphasize the child *playing* with the items, e.g., 'a cheerful 9-year-old child happily playing with a tent, train set, model cars, and reading books...'"
+  },
+  "k67": {
+    "group": "g3",
+    "id": "k67",
+    "name": "Xander",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k67/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 100,
+    "image_sha256": "a4b2f2151f5737d2e49bd64e11ad37b53d75e5cdaeb94038fc6d22f0dedee9cb",
+    "reasons": [
+      "The illustration shows a chess set and roller skates, but does not show an easel or dolls.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to specifically request the inclusion of an easel and dolls in the scene. Also, adjust the age of the child to be closer to 17, or remove the age specification if it's causing issues with the image generation."
+  },
+  "k167": {
+    "group": "g7",
+    "id": "k167",
+    "name": "Nate",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k167/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 161,
+    "image_sha256": "fb7ebd678852ecb706e3c6be710883c4d4d90749c8ed29efeb04a03a686c50aa",
+    "reasons": [
+      "The illustration shows a child with a soccer ball, but does not show the filament or gaming console.",
+      "The child appears much younger than 18 years old."
+    ],
+    "fix": "Revise the prompt to specifically request the child to be interacting with *all three* items (filament, gaming console, and soccer ball) simultaneously or in a clear sequence. Also, emphasize the 18-year-old age requirement. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 18-year-old child happily using filament *while* playing a gaming console and balancing a soccer ball on their foot on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k92": {
+    "group": "g4",
+    "id": "k92",
+    "name": "Hugo",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k92/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 454,
+    "tokens_out": 193,
+    "image_sha256": "c6fff521ab5c7041462fd895ab96501dc5557e23373818f84f08b3fa00e7e1cf",
+    "reasons": [
+      "The illustration does not show a star chart.",
+      "The illustration does not show dinosaurs.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the star chart should be in the child's hands and dinosaurs should be present in the scene. Add 'no signature' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 9-year-old child happily using a star chart and looking at dinosaurs on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k42": {
+    "group": "g2",
+    "id": "k42",
+    "name": "Seth",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k42/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 192,
+    "image_sha256": "62a106d9a2c95fd29b4c611e22f04b6cabf22095975e18253e6d769b121f1774",
+    "reasons": [
+      "The sewing kit and puzzles are not visible.",
+      "There appears to be a signature on the image."
+    ],
+    "fix": "Revise the prompt to explicitly state the sewing kit and puzzles should be actively being used by the child, and to reinforce 'no signatures' in the negative prompt. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 11-year-old child happily using a ballet outfit, *actively sewing with a sewing kit, building puzzles*, and setting up a tent on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, *no signatures*, no logos, no brand names.'"
+  },
+  "k117": {
+    "group": "g5",
+    "id": "k117",
+    "name": "Sara",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k117/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 449,
+    "tokens_out": 16,
+    "image_sha256": "3959668103cfcb3b49468a4e67efd951f907e21313214b9c990e9a04cf174eea",
+    "reasons": [],
+    "fix": ""
+  },
+  "k192": {
+    "group": "g8",
+    "id": "k192",
+    "name": "Alice",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k192/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 466,
+    "tokens_out": 97,
+    "image_sha256": "cd72fcd3c924335ca7498ce8a2df27ae452cc03fb3ea336e7ce6b54fb9d25273",
+    "reasons": [
+      "The illustration shows a remote control car and a chess set, but does *not* show a fairy wand or crafts.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state that all four items (Remote control car, fairy wand, chess set, crafts) must be present and visible. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k143": {
+    "group": "g6",
+    "id": "k143",
+    "name": "Uma",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k143/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 464,
+    "tokens_out": 88,
+    "image_sha256": "4990da63f33ded9651c3a448f5b30a09a32c4d7baab01775b32d6893cd489396",
+    "reasons": [
+      "The illustration shows a reading lamp and a coding kit, but does not show puzzles or a fishing guide.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state that puzzles and a fishing guide must be visible alongside the reading lamp and coding kit. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k68": {
+    "group": "g3",
+    "id": "k68",
+    "name": "Mia",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k68/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 466,
+    "tokens_out": 143,
+    "image_sha256": "11d8ac4008c2c08d109824c1a0b26c6eae02478ebb5eb9cb76350c55acee37a3",
+    "reasons": [
+      "The illustration shows a child using a music player, but does not show a racing track, photo album, or paint set.",
+      "The prompt requests all four gifts to be visible."
+    ],
+    "fix": "Revise the prompt to explicitly state that the child should be interacting with *all* of the gifts (music player, racing track, photo album, and paint set) simultaneously or in a clearly visible arrangement around them. For example: 'A cheerful 7-year-old child happily using a music player *while also having* a racing track set up nearby, a photo album open, and a paint set with brushes and colors visible.'"
+  },
+  "k168": {
+    "group": "g7",
+    "id": "k168",
+    "name": "Kate",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k168/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 117,
+    "image_sha256": "cf30cc727f53ba9f113903fda7cd101d39ac96a08bfaa45f73f77daad6ce0347",
+    "reasons": [
+      "The child is wearing a princess dress and headphones, but the video games and remote control car are not visible.",
+      "There is lettering/signature in the bottom left corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be *actively using* all the gifts (Princess dress, headphones, Video games, Remote control car) simultaneously or in a way that they are all clearly visible in the scene. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k93": {
+    "group": "g4",
+    "id": "k93",
+    "name": "Charlie",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k93/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 165,
+    "image_sha256": "71a74b86143fe0479ab4d8c5cce0ae0371bb19feac7cdd59e684542bb1f4ddc9",
+    "reasons": [
+      "The illustration does not show a stable playset. The child is wearing an astronaut costume, but is not interacting with a stable playset.",
+      "There is lettering/signature in the bottom left and right corners of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be *playing with* a stable playset, and to reinforce the 'no lettering' requirement. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 9-year-old child happily playing with a stable playset while wearing an astronaut costume on a sunny morning in Abidjan, Côte d'Ivoire... No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k43": {
+    "group": "g2",
+    "id": "k43",
+    "name": "Xara",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k43/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 466,
+    "tokens_out": 159,
+    "image_sha256": "4db4a01046ef1c62863c977a09fb3a5a6cb6366611a6b3a49ff04f7781d7dfcc",
+    "reasons": [
+      "The child is wearing a tiara, but is not shown using the music player, flying toys, or design software. They are simply standing and gesturing.",
+      "The gifts are floating around the child, not being *used* by the child."
+    ],
+    "fix": "Revise the prompt to specifically state the child is actively *using* each item. For example: 'A cheerful 9-year-old child happily wearing a tiara, listening to a music player with headphones, controlling flying toys with a remote, and designing something on design software on a laptop, on a sunny morning in Abidjan, Côte d'Ivoire...' Also, emphasize the child's interaction with the items, not just their presence."
+  },
+  "k118": {
+    "group": "g5",
+    "id": "k118",
+    "name": "Yuki",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k118/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "1b56a905ace90228c1ea15e9f81bb4b45213eb9cbb4371da17a9ef28ab2c8a2f",
+    "reasons": [],
+    "fix": ""
+  },
+  "k193": {
+    "group": "g8",
+    "id": "k193",
+    "name": "Bella",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k193/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 195,
+    "image_sha256": "f3cee524927807577b6660f16201e51a426288e4de87afaf0f4c5b53ffa7ef2c",
+    "reasons": [
+      "The prompt requests 'tech gadgets' in addition to Unicorns, but the image only shows a Unicorn and a basket. The child is not visibly *using* the Unicorn or tech gadgets, just standing near them.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily *interacting with* Unicorns and tech gadgets (e.g., a tablet, headphones) on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k144": {
+    "group": "g6",
+    "id": "k144",
+    "name": "Caleb",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k144/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 446,
+    "tokens_out": 16,
+    "image_sha256": "01d0c80dcead7c01473dd3ff3a0e1d2355ef26f2307189a73715450551051f08",
+    "reasons": [],
+    "fix": ""
+  },
+  "k69": {
+    "group": "g3",
+    "id": "k69",
+    "name": "Peter",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k69/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 455,
+    "tokens_out": 16,
+    "image_sha256": "5524801dff1dec93aabe5df90b1ced67ba3bee7d6c507e1cf60468b92d7f8c72",
+    "reasons": [],
+    "fix": ""
+  },
+  "k169": {
+    "group": "g7",
+    "id": "k169",
+    "name": "George",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k169/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 177,
+    "image_sha256": "6e41c2e78ff482bc92a5aa1b09b2575cee3b8969c8e6b3e8c4ee12b743143ca0",
+    "reasons": [
+      "The prompt requests both a Remote control car *and* Dolls, but the illustration only shows a remote control car.",
+      "The age of the child is specified as 14, but the children in the image appear much younger."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 14-year-old child happily using a Remote control car *and playing with Dolls*, on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k94": {
+    "group": "g4",
+    "id": "k94",
+    "name": "Leo",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k94/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 230,
+    "image_sha256": "7612deb215379843d1c7a69c88d4a15d431d05f92ae8b188173a3377ec737ec6",
+    "reasons": [
+      "The prompt requests the child to be using a chess set, tech gadgets, books, and a piano. The illustration only shows the child using a chess set. The other items are missing.",
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state the need for all four items (chess set, tech gadgets, books, and piano) to be visible and actively used by the child. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 6-year-old child happily using a chess set, tech gadgets, books, and a piano on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k119": {
+    "group": "g5",
+    "id": "k119",
+    "name": "Adam",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k119/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 201,
+    "image_sha256": "03dbaeece627130fe4a53b77441d6c124087c1066ce10bcc8fa8b9afdfb3ef62",
+    "reasons": [
+      "The child is using the RC helicopter, but the skateboard and Karaoke machine are missing.",
+      "There appears to be lettering on one of the buildings."
+    ],
+    "fix": "Revise the prompt to explicitly state that all three gifts (RC helicopter, skateboard, and Karaoke machine) must be visible in the scene and that no lettering should be present on any buildings. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 3-year-old child happily using RC helicopter, skateboard, and Karaoke machine on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and all gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names. Ensure no lettering is visible on any buildings.'"
+  },
+  "k44": {
+    "group": "g2",
+    "id": "k44",
+    "name": "Owen",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k44/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 465,
+    "tokens_out": 182,
+    "image_sha256": "d6393392eb16b282661fe5e2e5c2065bc2609511fec5e0f4898037df35efc3bd",
+    "reasons": [
+      "The illustration shows binoculars and an art set, but does not show a dollhouse or dance shoes.",
+      "The child appears much younger than 16 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state that all four gifts (dollhouse, dance shoes, binoculars, art set) must be visible and actively used by the child. Also, specify that the child should appear to be 16 years old. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 16-year-old child happily using a dollhouse, dance shoes, binoculars, and art set on a sunny morning in Abidjan, Côte d'Ivoire... Ensure all four gifts are clearly visible and in use by the child, and the child appears to be 16 years old.'"
+  },
+  "k145": {
+    "group": "g6",
+    "id": "k145",
+    "name": "Isla",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k145/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 141,
+    "image_sha256": "3fbdfe104d6b251fe0eff808a24eed694f76a3ddd9f651c76964c81bf7508951",
+    "reasons": [
+      "The child is only shown using video games. The prompt requires the child to be shown using video games, science experiments, a paint set, *and* a recipe book.",
+      "The scene is set in Abidjan, Côte d'Ivoire, but the architecture doesn't strongly reflect West African styles."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be shown engaging with *all* of the listed activities (video games, science experiments, paint set, and recipe book) simultaneously or in a clearly visible arrangement. Add 'West African architecture' to the prompt to emphasize the location's visual style."
+  },
+  "k194": {
+    "group": "g8",
+    "id": "k194",
+    "name": "Bella",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k194/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 460,
+    "tokens_out": 178,
+    "image_sha256": "e81f9ff97d23edcf49d17e7d8392c2377c74cf829981b765a8689ec110f79d75",
+    "reasons": [
+      "The prompt requests the child to be using science experiments, comic books, *and* a coding kit. The illustration shows a child with a science experiment (beaker) and what appears to be comic books, but the coding kit is missing.",
+      "The child appears older than 2 years old."
+    ],
+    "fix": "Revise the prompt to specifically emphasize all three items (science experiments, comic books, and coding kit) being actively used by the child. Add 'specifically a 2-year-old child' to the prompt to ensure the age is correct. For example: 'A warm watercolor children's storybook illustration: a cheerful 2-year-old child happily using science experiments, comic books, and a coding kit on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k70": {
+    "group": "g3",
+    "id": "k70",
+    "name": "Brooke",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k70/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 466,
+    "tokens_out": 116,
+    "image_sha256": "e3c610f5f388785f4f61e558192287feed441135d2fc9b6a5573b8d3f17f98c9",
+    "reasons": [
+      "The illustration does not show a star chart, dollhouse, or dinosaurs. Only a sleeping bag is present.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the arrangement of the items. For example: 'A cheerful 6-year-old child happily looking at a star chart while lying in a sleeping bag, with a dollhouse and several toy dinosaurs nearby.' Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k170": {
+    "group": "g7",
+    "id": "k170",
+    "name": "Sam",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k170/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 454,
+    "tokens_out": 172,
+    "image_sha256": "8d127838c2280cba7ff3bdf42a497a3d8665d8f15903d7bc7ed40c20c05dcb34",
+    "reasons": [
+      "The illustration does not show dinosaurs.",
+      "The illustration does not show the child using dance shoes."
+    ],
+    "fix": "Revise the prompt to explicitly state the child is *dancing* while wearing dance shoes, and to include dinosaurs in the scene. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 9-year-old child happily *dancing in dance shoes* with *dinosaurs* on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k95": {
+    "group": "g4",
+    "id": "k95",
+    "name": "Xara",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k95/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 167,
+    "image_sha256": "31ca294d021c3936140fd084d2719cddf516b9c08c8c23f49af90a9ad1a16fc3",
+    "reasons": [
+      "There is a signature visible in the bottom right corner of the image.",
+      "The camping gear is minimal - a tent and a small cooler. The prompt asks for 'Camping gear' which implies more than just these two items."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' and to request more detailed camping gear, such as a sleeping bag, backpack, lantern, or camping chair. For example: 'A warm watercolor children's storybook illustration: a cheerful 9-year-old child happily using Camping gear (including a tent, sleeping bag, and backpack) on a sunny morning in Abidjan, Côte d'Ivoire... No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k120": {
+    "group": "g5",
+    "id": "k120",
+    "name": "Vera",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k120/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 449,
+    "tokens_out": 69,
+    "image_sha256": "e1e8626cef07ef3de895a4ca4377f23a50bc4f29efdbb56f9aeb4077df708eff",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image, which violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' or 'remove any signatures' to ensure the generated image adheres to the negative constraint."
+  },
+  "k146": {
+    "group": "g6",
+    "id": "k146",
+    "name": "Jake",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k146/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 454,
+    "tokens_out": 16,
+    "image_sha256": "73eedad66f9f108e69bff74ad24ecfff6fc95e6853adad48de790ef49216c76c",
+    "reasons": [],
+    "fix": ""
+  },
+  "k45": {
+    "group": "g2",
+    "id": "k45",
+    "name": "Sam",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k45/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 159,
+    "image_sha256": "f7c0386bd55309ecf5e524979ea895835b00728a11b0bb28d3ebaa789576730e",
+    "reasons": [
+      "The child is using a tea set, but the tiara and board games are not visible.",
+      "The child appears younger than 15 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state the child must be wearing a tiara *while* using the tea set and playing a board game. Also, add 'a 15-year-old child' to the prompt to reinforce the age requirement. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 15-year-old child happily wearing a tiara and playing a board game while also using a tea set on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k195": {
+    "group": "g8",
+    "id": "k195",
+    "name": "Olivia",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k195/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 248,
+    "image_sha256": "75bd37d0fb9de5b15950c57e9206d031d4984f29a1a5fcf32c5a738128e8a8dd",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "The prompt asks for filament to be shown, but it is not clear if the line going up is the filament or the fishing line.",
+      "The age of the child is not clearly 15 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' and to emphasize the visibility of the filament as a separate element from the fishing line. Also, add details to the child's appearance to suggest they are 15 years old (e.g., slightly more developed features, clothing style). For example: 'A warm watercolor children's storybook illustration: a cheerful 15-year-old child happily using filament *and* a fishing rod on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. The filament should be clearly visible alongside the fishing line. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k71": {
+    "group": "g3",
+    "id": "k71",
+    "name": "Hannah",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k71/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 130,
+    "image_sha256": "422ea7ddfbdfa42d1185ce7ab2708369a5c39db5044e3c71b20bccef7bc9249a",
+    "reasons": [
+      "The child is using a gift box and an RC helicopter, but the sewing kit and patterns are missing.",
+      "The child is not actively *using* the RC helicopter, just looking at it."
+    ],
+    "fix": "Revise the prompt to specifically instruct the AI to show the child actively engaged with all three items: the sewing kit (perhaps sewing a patch), the RC helicopter (being flown or held in a way that shows it's being used), and patterns (spread out nearby or being used in a craft). Emphasize the child's interaction with each item."
+  },
+  "k96": {
+    "group": "g4",
+    "id": "k96",
+    "name": "Henry",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k96/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 112,
+    "image_sha256": "231346380733088b0e497590ed7024cb595121957860dbc6be8bbf1c836d5c01",
+    "reasons": [
+      "The prompt requests the child to be using a tackle box, camera, and books. The illustration shows the child using a tackle box, but the camera and books are missing.",
+      "There is a signature in the bottom right corner of the image."
+    ],
+    "fix": "Revise the prompt to explicitly state 'The child must be interacting with a tackle box, a camera, and books simultaneously or in close proximity.' Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k171": {
+    "group": "g7",
+    "id": "k171",
+    "name": "Tom",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k171/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 262,
+    "image_sha256": "28eb4859a24ee8a649e177a01e1e3caead015d2897e431920ae41f2afefc576c",
+    "reasons": [
+      "The child is holding something, but it's not clear if it's a Magic kit, beads, or space toys. The prompt specifically requests the child *using* these items, and they are not visibly in use.",
+      "The child's age is not 17, they appear much younger.",
+      "The scene is missing vibrant West African colors."
+    ],
+    "fix": "Refine the prompt to emphasize the child actively *using* the Magic kit, beads, and space toys. Specify the child's age as 17 and add 'vibrant West African textiles and patterns' to the prompt to ensure the colors are more representative of the region. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily *playing with* a Magic kit, beads, and space toys on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African textiles and patterns, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k121": {
+    "group": "g5",
+    "id": "k121",
+    "name": "Xander",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k121/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 457,
+    "tokens_out": 190,
+    "image_sha256": "2a7d4d93c5098c080b9e09d3b5b8f67dea268e19b316487f6c65df54b8fa49b8",
+    "reasons": [
+      "The tools are not clearly visible. While there are some objects near the tent, they are not distinctly identifiable as 'tools' as requested in the prompt.",
+      "The child appears much younger than 14 years old."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 14-year-old child happily using a tent, horse toys, and clearly visible tools (e.g., a small shovel, a hammer, a wrench) on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k147": {
+    "group": "g6",
+    "id": "k147",
+    "name": "Xara",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k147/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 205,
+    "image_sha256": "dd552533c0cda9715d30134e0d51833d3d4b4ea16bc10f562be53ca580d1dcf4",
+    "reasons": [
+      "The child is not wearing a princess dress.",
+      "The jump rope is present but not being *used* by the child.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the child *is wearing* a princess dress and *is actively using* the jump rope. Add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily using binoculars *and a jump rope*, wearing a Princess dress on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k46": {
+    "group": "g2",
+    "id": "k46",
+    "name": "Alice",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k46/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 449,
+    "tokens_out": 16,
+    "image_sha256": "9c7035284d7f57b2225f5c74c17fb479f711ddf6771da37f276983e64b81abd7",
+    "reasons": [],
+    "fix": ""
+  },
+  "k72": {
+    "group": "g3",
+    "id": "k72",
+    "name": "Seth",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k72/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 456,
+    "tokens_out": 16,
+    "image_sha256": "aafc831db5cccea2e43538f3994a63a0cdd68e32c9e75288fb7bbae32724ae37",
+    "reasons": [],
+    "fix": ""
+  },
+  "k196": {
+    "group": "g8",
+    "id": "k196",
+    "name": "Riley",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k196/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 447,
+    "tokens_out": 171,
+    "image_sha256": "8765ce12eecf757986c51e9c35b3d30a61cf225745f4a197d5b7a752362cfe74",
+    "reasons": [
+      "The child is standing *near* the tracks, but not actively *using* them. The prompt specifically requests the child 'happily using tracks'.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to emphasize the child actively engaging with the tracks (e.g., running on them, playing with a toy train on them). Also, specify details to make the child appear 17 years old (e.g., height, build, clothing style). For example: 'A cheerful 17-year-old child happily running and playing on train tracks on a sunny morning in Abidjan, Côte d'Ivoire...'. Consider adding details about the child's appearance to ensure they look 17."
+  },
+  "k97": {
+    "group": "g4",
+    "id": "k97",
+    "name": "Ian",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k97/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 138,
+    "image_sha256": "81a82adea1dc1bd2878b76f5dc4c281a02c7e38dd5232099c3bca589869c43d0",
+    "reasons": [
+      "The brief asks for drawing supplies to be visible, but they are not present in the image.",
+      "The child appears much younger than 17 years old."
+    ],
+    "fix": "Revise the prompt to explicitly state the inclusion of drawing supplies (e.g., sketchbook, pencils, crayons) near the child. Also, adjust the prompt to better reflect a 17-year-old's appearance, perhaps by specifying features like height or more mature facial structure. For example: 'A cheerful 17-year-old child, appearing as a young adult, happily using a Telescope and drawing supplies...'"
+  },
+  "k122": {
+    "group": "g5",
+    "id": "k122",
+    "name": "Isla",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k122/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 459,
+    "tokens_out": 111,
+    "image_sha256": "619a66eaebde5e0a1b9b0545ad4f71ad476b14fcbfb129142214daeb5ac8e0d4",
+    "reasons": [
+      "The cooking set is missing.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the cooking set must be visible and to reinforce 'no signatures'. For example: 'Storybook scene: ... a cheerful 11-year-old child happily using reading lamp, tent, *and cooking set* on a sunny morning... No text, no letters, no lettering, *no signatures*, no logos, no brand names.'"
+  },
+  "k172": {
+    "group": "g7",
+    "id": "k172",
+    "name": "Noah",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k172/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 156,
+    "image_sha256": "d35e8c0f02fe8871281fe5760b8692cd0f97f52485d19d78e418d398b3b50d47",
+    "reasons": [
+      "The illustration shows a child with a small red toy, but does not show the requested items: Art supplies, tracks, nature guide, or a piano.",
+      "The scene is missing the requested items.",
+      "The child is not *using* any of the requested items."
+    ],
+    "fix": "Revise the prompt to specifically request the child actively using art supplies, a nature guide, tracks (perhaps toy train tracks), and a small piano. For example: 'A cheerful 5-year-old child happily *painting with art supplies*, *looking at a nature guide*, *playing with toy tracks*, and *playing a small piano* on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k47": {
+    "group": "g2",
+    "id": "k47",
+    "name": "Fiona",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k47/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 448,
+    "tokens_out": 60,
+    "image_sha256": "d5b688c361924bed00fdcfe166e552b22602f707bd83a058df5b7ed6452ab1f0",
+    "reasons": [
+      "There is a signature 'mono.ile' in the bottom right corner, which violates the 'Must not show' requirement of no signatures."
+    ],
+    "fix": "Add 'no signatures' to the negative prompt to reinforce the requirement."
+  },
+  "k148": {
+    "group": "g6",
+    "id": "k148",
+    "name": "Zoe",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k148/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 457,
+    "tokens_out": 16,
+    "image_sha256": "ca84a7c5bc9add201fc77e3f7696895d89513c6f1f4231bbc01b5bb5f1606ca6",
+    "reasons": [],
+    "fix": ""
+  },
+  "k197": {
+    "group": "g8",
+    "id": "k197",
+    "name": "Tom",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k197/illustration.png",
+    "verdict": "PASS",
+    "tokens_in": 448,
+    "tokens_out": 16,
+    "image_sha256": "d70bd235e32ec5768960bdfa6e4ec5fe81b82bb10aa3224244860ce4afeeb217",
+    "reasons": [],
+    "fix": ""
+  },
+  "k73": {
+    "group": "g3",
+    "id": "k73",
+    "name": "Mia",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k73/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 181,
+    "image_sha256": "73bb63d78962d477ec5b9e11ee1e80dbf1de170c4a8c22e888c877b9852f8743",
+    "reasons": [
+      "The prompt specifies 'tech gadgets' but only a tablet is shown. More than one gadget should be visible.",
+      "The age of the child is specified as 14, but the child appears much younger."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 14-year-old child happily using a tiara and multiple tech gadgets (e.g., tablet, smartwatch, headphones) on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gift clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k98": {
+    "group": "g4",
+    "id": "k98",
+    "name": "Caleb",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k98/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 126,
+    "image_sha256": "da9ef498a6fb265f6c01cfb6b6be04dfcfcff456210e95c45b88e7e301af3103",
+    "reasons": [
+      "The child is holding a ball of filament, but is not *using* crafts or filament. The prompt specifically asks for the child to be actively engaged with the crafts/filament.",
+      "There is lettering visible on one of the houses ('LM')."
+    ],
+    "fix": "Revise the prompt to emphasize the child *actively using* the crafts and filament. For example: 'A cheerful 8-year-old child happily *creating with* crafts and filament...'. Also, add 'no writing on buildings' to the 'Must not show' list."
+  },
+  "k123": {
+    "group": "g5",
+    "id": "k123",
+    "name": "Ian",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k123/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 182,
+    "image_sha256": "928eb4c771577d14ecfe719ed7ae80a22ba23855b101deb2906e014c12a62b64",
+    "reasons": [
+      "The prompt requests the child to be using *both* video games *and* roller skates, but the illustration only shows the child using roller skates.",
+      "The prompt specifies a 12-year-old child, but the child appears younger than 12."
+    ],
+    "fix": "Revise the prompt to: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 12-year-old child happily using Video games *while* roller skating on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the gifts clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k48": {
+    "group": "g2",
+    "id": "k48",
+    "name": "Frank",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k48/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 451,
+    "tokens_out": 97,
+    "image_sha256": "8a239cc6c891b2512d057dc91544af800854c7d408245f81e2cbf7809df5cb35",
+    "reasons": [
+      "The child is holding a ball, not using a hula hoop. The prompt specifically requests the child *using* a hula hoop.",
+      "There is a signature in the bottom right corner."
+    ],
+    "fix": "Revise the prompt to explicitly state the child should be actively spinning or playing with the hula hoop around their waist or limbs. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k173": {
+    "group": "g7",
+    "id": "k173",
+    "name": "Felix",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k173/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 450,
+    "tokens_out": 147,
+    "image_sha256": "f16dc2cec6942bc224709d9bc0cfc4ca9d6f1c512b9e5b400bcb42278d0d67c6",
+    "reasons": [
+      "The prompt asks for 'tracks, skateboard' but the image only shows a skateboard. Tracks are missing.",
+      "The prompt asks for a 2-year-old child, but the age is difficult to determine from the image."
+    ],
+    "fix": "Revise the prompt to specifically request 'a 2-year-old child using both tracks and a skateboard' and emphasize the inclusion of tracks in the scene. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 2-year-old child happily using tracks *and* a skateboard on a sunny morning in Abidjan, Côte d'Ivoire...'"
+  },
+  "k149": {
+    "group": "g6",
+    "id": "k149",
+    "name": "Carter",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k149/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 194,
+    "image_sha256": "feaf977a658286edfebdce49c0e1fef9ba81d7a3a5a4464da96fa0b1472ec846",
+    "reasons": [
+      "The illustration does not show the Superhero action figures or the Sewing kit. The child is holding something, but it's not clear what it is, and there's no sewing kit visible.",
+      "The child is facing away from the viewer, making it difficult to assess if they are 'happily using' anything."
+    ],
+    "fix": "Revise the prompt to specifically request the child to be *actively playing with* both the Superhero action figures and the Sewing kit.  Also, specify the child should be facing the viewer or at least be shown interacting with the items in a way that demonstrates use. For example: 'A cheerful 9-year-old child happily playing with Superhero action figures and a Sewing kit...'. Add details about how the child is using the items, e.g., 'the child is dressing a superhero action figure with a piece of fabric from the sewing kit'."
+  },
+  "k198": {
+    "group": "g8",
+    "id": "k198",
+    "name": "Iris",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k198/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 170,
+    "image_sha256": "30e3cba8644ba244b2dada53959ff4d222025cce7af46b7155aff12317a9b56b",
+    "reasons": [
+      "The child is wearing a princess dress and holding tools, but there is no camping gear visible in the image.",
+      "The prompt requests the child to be *using* all three items (Princess dress, tools, Camping gear), but the child is only wearing the dress and holding the tools. The camping gear is present as a tent, but not being used by the child."
+    ],
+    "fix": "Revise the prompt to specifically request the child to be actively *using* all three items: 'A cheerful 9-year-old child happily using a Princess dress, tools, *and setting up* Camping gear on a sunny morning in Abidjan, Côte d'Ivoire...' or '...playing with Camping gear...' to ensure the child is interacting with the camping equipment."
+  },
+  "k74": {
+    "group": "g3",
+    "id": "k74",
+    "name": "Henry",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k74/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 93,
+    "image_sha256": "1ff281497d2b69be66fd2ac595f6a3de5673c336e089f0027683e691f64559ab",
+    "reasons": [
+      "The child is holding a stick, but not using a fairy wand as requested.",
+      "The illustration includes a signature ('Ole') which is explicitly forbidden."
+    ],
+    "fix": "Revise the prompt to specifically state the child *must* be actively using the fairy wand, perhaps 'child waving a fairy wand at the RC helicopter'. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k99": {
+    "group": "g4",
+    "id": "k99",
+    "name": "Brooke",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k99/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 115,
+    "image_sha256": "d88c7d530416edb41acb2a588ab5cffc88b89399194957d4a98a368897aaa8f4",
+    "reasons": [
+      "The prompt requests the child to be using a Train set, Video games, *and* science experiments, but the illustration only shows the train set.",
+      "There is a signature visible in the bottom left corner."
+    ],
+    "fix": "Revise the prompt to specifically request the inclusion of all three gifts: 'A cheerful 15-year-old child happily using a Train set, Video games, and science experiments...'. Also, add 'no signatures' to the 'Must not show' list."
+  },
+  "k124": {
+    "group": "g5",
+    "id": "k124",
+    "name": "Hannah",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k124/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 456,
+    "tokens_out": 118,
+    "image_sha256": "4dbb04d9be41e98d7c41bcf7742cadc01b240da4a0b6c992c0930a7e87c7eaae",
+    "reasons": [
+      "The child is using board games, but the microphone and microscope are missing.",
+      "The scene is set in Abidjan, Côte d'Ivoire, but it's not immediately clear if the architecture and colors are distinctly West African."
+    ],
+    "fix": "Revise the prompt to explicitly state: 'A cheerful 5-year-old child happily using Board games, a microphone, and a microscope on a sunny morning in Abidjan, Côte d'Ivoire... Ensure the architecture and colors are distinctly West African.'"
+  },
+  "k49": {
+    "group": "g2",
+    "id": "k49",
+    "name": "Tina",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k49/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 126,
+    "image_sha256": "508655d9ac118c2aa7bec9e21acd177c35a674ff746e60b404bf98710f28c0dc",
+    "reasons": [
+      "The child is using a beanbag, not a sleeping bag.",
+      "The child is not using a tackle box.",
+      "Tracks are not visible in the scene."
+    ],
+    "fix": "Revise the prompt to specifically request a sleeping bag, a tackle box, and tracks (e.g., toy train tracks or animal tracks).  Be more explicit about the child *interacting* with these items. For example: 'A cheerful 1-year-old child happily *inside* a sleeping bag, *playing with* a tackle box *near* tracks...'"
+  },
+  "k174": {
+    "group": "g7",
+    "id": "k174",
+    "name": "Riley",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k174/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 104,
+    "image_sha256": "ef7899ac699f711e16628ceec21de8c83fbff26985d94a5e23fd9b0670c74350",
+    "reasons": [
+      "The coding kit and comic books are not clearly visible. Only the RC helicopter is present and clearly shown.",
+      "There is lettering/signature in the bottom left and right corners of the image."
+    ],
+    "fix": "Revise the prompt to emphasize the need for all three gifts (coding kit, RC helicopter, and comic books) to be clearly visible and prominently featured in the scene. Add 'no signatures' to the 'Must not show' list."
+  },
+  "k150": {
+    "group": "g6",
+    "id": "k150",
+    "name": "Diana",
+    "job_id": "aijob-e00w01qa4x7jpe99wm",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g6/cards/k150/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 465,
+    "tokens_out": 146,
+    "image_sha256": "e41a649fb59d5093177a7ec24986c52646bf1546ee894bcd84845d3a254ad583",
+    "reasons": [
+      "The illustration shows a child using a fishing rod and headphones, but does *not* show a fairy wand or a trampoline.",
+      "The child appears younger than 15 years old."
+    ],
+    "fix": "Revise the prompt to explicitly request the inclusion of *all* four gifts (fishing rod, fairy wand, trampoline, and headphones) and to emphasize the child's age as 15. Consider adding details about how the child is using the fairy wand and trampoline to ensure they are clearly visible. For example: '...happily using a Fishing rod, waving a fairy wand, bouncing on a Trampoline, and listening to music with headphones...'"
+  },
+  "k199": {
+    "group": "g8",
+    "id": "k199",
+    "name": "Frank",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k199/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 453,
+    "tokens_out": 186,
+    "image_sha256": "3bf45cc8a6643b21f1a6b238be69d36bde672146078bec794ec1437cf096856c",
+    "reasons": [
+      "The child appears much younger than 16 years old.",
+      "The Lego set is present, but not prominently 'in use' - it's more scattered around. The child is painting, not actively building with Lego.",
+      "The child is not alone, there is another child present."
+    ],
+    "fix": "Refine the prompt to emphasize the age of the child (e.g., 'a 16-year-old teenager') and their active engagement with the Lego set (e.g., 'actively building a Lego creation'). Also, specify that the child is alone. For example: 'A warm watercolor children's storybook illustration: a cheerful 16-year-old teenager happily building with a Lego set and standing near an easel on a sunny morning in Abidjan, Côte d'Ivoire... The child is alone.'"
+  },
+  "k75": {
+    "group": "g3",
+    "id": "k75",
+    "name": "Noah",
+    "job_id": "aijob-e00dpjn2hazpm5qh5n",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g3/cards/k75/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 455,
+    "tokens_out": 200,
+    "image_sha256": "7f1fdd76a2d035d1a14e63a0b9dba1505086535e3af7f0a71cd99a6d6ccc9128",
+    "reasons": [
+      "There is a signature in the bottom right corner of the image.",
+      "The prompt asks for a 'fishing guide' to be shown, but only a fishing rod is visible. A guide (person) should be present with the child."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no signatures' and to include 'a fishing guide (person) assisting the child'. For example: 'Storybook scene: A warm watercolor children's storybook illustration: a cheerful 17-year-old child happily being assisted by a fishing guide, using a fishing rod on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light. Vibrant West African colors, whimsical picture-book style, the child and the guide clearly visible. No text, no letters, no lettering, no signatures, no logos, no brand names.'"
+  },
+  "k100": {
+    "group": "g4",
+    "id": "k100",
+    "name": "Victor",
+    "job_id": "aijob-e00fzn2453de84xxdv",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g4/cards/k100/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 462,
+    "tokens_out": 142,
+    "image_sha256": "2b448485defd28fde696aeca0e49b76c7a317be477566a5eb32984d1a8d35f86",
+    "reasons": [
+      "The illustration shows a drone, but not a planetarium, telescope, or karaoke machine.",
+      "The child is not actively *using* the drone, just standing near it."
+    ],
+    "fix": "Revise the prompt to specifically request the child interacting with *all* of the listed items: 'A cheerful 7-year-old child happily using a planetarium, telescope, drone, and karaoke machine...'.  Also, emphasize the child's interaction with the items, e.g., 'looking through the telescope', 'operating the drone controls', 'singing into the karaoke microphone', 'observing the planetarium projection'."
+  },
+  "k125": {
+    "group": "g5",
+    "id": "k125",
+    "name": "Owen",
+    "job_id": "aijob-e00vgq1szv4cy08g61",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g5/cards/k125/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 463,
+    "tokens_out": 228,
+    "image_sha256": "d5151aacfdd5905ba7732eeea19f37f0f7d68afb52a615dd7dd04192b8adc62e",
+    "reasons": [
+      "The prompt requests the child to be *using* fabric, musical instruments, and a ballet outfit, but the child is only *near* a tent and holding what appears to be a stick (potentially for the tent). The ballet outfit is present as a dress, but not being *used* for ballet. Fabric and musical instruments are missing.",
+      "The prompt specifies Abidjan, Côte d'Ivoire, and while the scene evokes a West African setting, it doesn't explicitly demonstrate elements unique to Abidjan."
+    ],
+    "fix": "Revise the prompt to be more specific about how the child is interacting with the items. For example: 'A cheerful 11-year-old child happily *playing* a drum, *draping* fabric as a cape, *practicing ballet* in a ballet outfit, and *setting up* a tent on a sunny morning in Abidjan, Côte d'Ivoire...'. Also, add details to the background to make it more clearly Abidjan, such as specific architectural styles or landmarks."
+  },
+  "k50": {
+    "group": "g2",
+    "id": "k50",
+    "name": "Uma",
+    "job_id": "aijob-e00z4qrk56ept9exvy",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g2/cards/k50/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 458,
+    "tokens_out": 160,
+    "image_sha256": "765ff67c7427b3085f67b45558229e3728a87b166986af6afe1b6ef7a212335f",
+    "reasons": [
+      "The illustration shows a child using a beanbag chair, not a sleeping bag.",
+      "The illustration does not show a Karaoke machine.",
+      "The illustration does not show patterns as requested in the prompt."
+    ],
+    "fix": "Revise the prompt to specifically request a sleeping bag and a karaoke machine. Add 'West African patterns on the sleeping bag or surrounding environment' to ensure patterns are included. For example: 'A warm watercolor children's storybook illustration: a cheerful 5-year-old child happily using a sleeping bag with West African patterns and a Karaoke machine, on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a lagoon in the distance and soft golden morning light.'"
+  },
+  "k175": {
+    "group": "g7",
+    "id": "k175",
+    "name": "Penny",
+    "job_id": "aijob-e00zsvdah5axpr6s6k",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g7/cards/k175/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 461,
+    "tokens_out": 162,
+    "image_sha256": "03a177704901826ec063c126fe9e3b78a3cb50d30aecf03aa93cd93432329e29",
+    "reasons": [
+      "The child is shown with a tiara and a photo album, but the star chart is missing.",
+      "The scene is set in Abidjan, Côte d'Ivoire, but the lagoon is not clearly visible."
+    ],
+    "fix": "Revise the prompt to explicitly state the child must be actively looking at or interacting with a star chart. Add 'clearly visible lagoon' to the description of the background. For example: 'A cheerful 10-year-old child happily looking at a star chart, holding a photo album, and wearing a tiara on a sunny morning in Abidjan, Côte d'Ivoire, with colorful houses, palm trees, a *clearly visible* lagoon in the distance and soft golden morning light.'"
+  },
+  "k200": {
+    "group": "g8",
+    "id": "k200",
+    "name": "Bella",
+    "job_id": "aijob-e00kek9evgtyeyzrnj",
+    "key": "runs/03-batch-media-generation-at-scale/hw3-abidjan/g8/cards/k200/illustration.png",
+    "verdict": "RETRY",
+    "tokens_in": 467,
+    "tokens_out": 149,
+    "image_sha256": "6ac3ad91bf1e4686714d504f0a85770c120e27a02f1f382a18e443735f2c81d3",
+    "reasons": [
+      "The illustration does not show the Superhero action figures, 3D printer, or star chart. The child is present, but not interacting with these items.",
+      "There is a signature in the bottom right corner, which violates the 'Must not show' rule."
+    ],
+    "fix": "Revise the prompt to explicitly state how the child should be interacting with the Superhero action figures, 3D printer, and star chart. For example: 'A cheerful 18-year-old child happily 3D printing a superhero action figure while looking at a star chart on a sunny morning...'. Also, add 'no signatures' to the 'Must not show' list."
+  }
+}
